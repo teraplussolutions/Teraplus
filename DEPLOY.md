@@ -35,6 +35,8 @@ Create the repository on GitHub first if it does not exist.
 4. Framework: **Next.js** (auto-detected).
 5. Deploy.
 
+**Live preview:** https://teraplus-website.vercel.app
+
 ### Domains
 
 In Vercel project **Settings → Domains**, add:

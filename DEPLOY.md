@@ -6,7 +6,7 @@ Production site: **https://teraplus.net**
 
 - **Hosting:** Vercel Hobby (free)
 - **DNS:** Cloudflare (your account)
-- **Repo:** `teraplussolutions/teraplus-website`
+- **Repo:** `teraplussolutions/Teraplus` → https://github.com/teraplussolutions/Teraplus.git
 - **Vercel project name:** `teraplus-website`
 
 No environment variables required. Contact is mailto/tel only — no Resend or API keys.
@@ -17,7 +17,7 @@ No environment variables required. Contact is mailto/tel only — no Resend or A
 
 ```powershell
 cd C:\Users\ADMIN\Desktop\TeraPlus\website
-git remote add origin https://github.com/teraplussolutions/teraplus-website.git
+git remote add origin https://github.com/teraplussolutions/Teraplus.git
 git add -A
 git commit -m "feat: Teraplus Solutions marketing website"
 git push -u origin main

@@ -1,0 +1,145 @@
+{
+  "meta": {
+    "title": "Teraplus Solutions — IT Solutions & Software Development",
+    "description": "Professional IT solutions: mobile apps, web development, cloud, SaaS, IT support, and consultancy. Skopje, Macedonia."
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "projects": "Projects",
+    "industries": "Industries",
+    "about": "About",
+    "contact": "Contact",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "language": {
+    "label": "Select language"
+  },
+  "footer": {
+    "company": "Company",
+    "about": "About Us",
+    "careers": "Careers",
+    "projects": "Projects",
+    "contact": "Contact",
+    "solutions": "Solutions",
+    "customSoftware": "Custom Software",
+    "saas": "SaaS Development",
+    "cloud": "Cloud Solutions",
+    "digitalTransform": "Digital Transformation",
+    "services": "Services",
+    "mobile": "Mobile Apps",
+    "web": "Web Development",
+    "security": "Cybersecurity",
+    "viewAll": "View all services",
+    "industries": "Industries",
+    "healthcare": "Healthcare",
+    "finance": "Finance",
+    "viewAllIndustries": "View all industries",
+    "resources": "Resources",
+    "resourcesPage": "Resources & FAQs",
+    "terms": "Terms of Use",
+    "privacy": "Privacy Policy",
+    "contactCol": "Contact",
+    "copyright": "© {year} Teraplus Solutions. All rights reserved."
+  },
+  "home": {
+    "hero1Title": "Enterprise IT Solutions Built for Scale",
+    "hero1Sub": "From mobile apps to cloud infrastructure — we deliver technology that drives your business forward.",
+    "hero1Cta": "Explore Services",
+    "hero2Title": "Mobile App Development Excellence",
+    "hero2Sub": "Native and cross-platform applications engineered for performance, security, and user experience.",
+    "hero2Cta": "Mobile Development",
+    "hero3Title": "Web & SaaS Platforms That Perform",
+    "hero3Sub": "Modern websites, web applications, and SaaS products built with proven technologies.",
+    "hero3Cta": "Web Solutions",
+    "hero4Title": "IT Support & Managed Services",
+    "hero4Sub": "Reliable technical support and managed IT so your team can focus on what matters.",
+    "hero4Cta": "Get Support",
+    "hero5Title": "Transform Your Business with Technology",
+    "hero5Sub": "Strategic IT consultancy and digital transformation for organizations ready to innovate.",
+    "hero5Cta": "Contact Us",
+    "learnMore": "Learn more",
+    "focusTitle": "Core Services",
+    "focusSubtitle": "Our primary areas of expertise",
+    "projectsTitle": "Portfolio Examples",
+    "projectsSubtitle": "Illustrative solutions across industries",
+    "viewProjects": "View all projects",
+    "industriesTitle": "Industries We Serve",
+    "aboutTeaser": "About Teraplus Solutions",
+    "aboutText": "We are a multi-disciplinary IT company delivering software, cloud, and support services internationally.",
+    "aboutCta": "About Us",
+    "ctaTitle": "Ready to start your project?",
+    "ctaSub": "Contact our team to discuss your requirements.",
+    "ctaButton": "Get in Touch"
+  },
+  "common": {
+    "learnMore": "Learn more",
+    "getInTouch": "Get in Touch",
+    "viewAll": "View all",
+    "benefits": "Benefits",
+    "process": "Our Process",
+    "technologies": "Technologies",
+    "portfolio": "Portfolio Examples",
+    "relatedProjects": "Related portfolio examples",
+    "allServices": "All Services",
+    "allIndustries": "All Industries",
+    "filterIndustry": "Industry",
+    "filterService": "Service",
+    "filterAll": "All",
+    "noResults": "No projects match your filters.",
+    "emailUs": "Email Us",
+    "callUs": "Call Us",
+    "challenge": "Challenge",
+    "approach": "Approach",
+    "outcome": "Outcome",
+    "challenges": "Challenges We Solve",
+    "relatedServices": "Related Services",
+    "mission": "Mission",
+    "vision": "Vision",
+    "values": "Values",
+    "timeline": "Company Timeline",
+    "teamExpertise": "Team & Expertise",
+    "ourApproach": "Our Approach",
+    "globalReach": "Global Reach",
+    "overview": "Overview",
+    "faq": "Frequently Asked Questions",
+    "ourProcess": "Our Process",
+    "careersTitle": "Join Our Team",
+    "careersText": "We are always interested in talented professionals who share our passion for technology.",
+    "careersCta": "Contact Us About Careers",
+    "legal": "Legal",
+    "termsTitle": "Terms of Use",
+    "privacyTitle": "Privacy Policy",
+    "lastUpdated": "Last updated: June 2026"
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "We would love to hear from you.",
+    "general": "General inquiries",
+    "legal": "Legal inquiries"
+  },
+  "about": {
+    "title": "About Us",
+    "subtitle": "Teraplus Solutions",
+    "teamIntro": "Our multi-disciplinary team brings deep experience across software engineering, cloud infrastructure, and IT operations — without individual profiles, we let our collective capability speak through the work we deliver."
+  },
+  "resources": {
+    "title": "Resources & FAQs",
+    "subtitle": "Answers to common questions about working with Teraplus Solutions"
+  },
+  "industriesPage": {
+    "subtitle": "Technology solutions tailored to your sector"
+  },
+  "projectsPage": {
+    "subtitle": "Generalized examples of solutions we deliver"
+  },
+  "servicesPage": {
+    "subtitle": "Comprehensive IT solutions for modern businesses"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "The page you are looking for does not exist.",
+    "home": "Back to Home"
+  }
+}

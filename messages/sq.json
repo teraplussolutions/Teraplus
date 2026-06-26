@@ -1,0 +1,145 @@
+{
+  "meta": {
+    "title": "Teraplus Solutions — Zgjidhje IT dhe zhvillim software-i",
+    "description": "Zgjidhje profesionale IT: aplikacione mobile, zhvillim web, cloud, SaaS, mbështetje IT dhe konsulencë. Shkup, Maqedoni."
+  },
+  "nav": {
+    "home": "Kryefaqja",
+    "services": "Shërbimet",
+    "projects": "Projektet",
+    "industries": "Industritë",
+    "about": "Rreth nesh",
+    "contact": "Kontakt",
+    "openMenu": "Hap menunë",
+    "closeMenu": "Mbyll menunë"
+  },
+  "language": {
+    "label": "Zgjidhni gjuhën"
+  },
+  "footer": {
+    "company": "Kompania",
+    "about": "Rreth nesh",
+    "careers": "Karriera",
+    "projects": "Projektet",
+    "contact": "Kontakt",
+    "solutions": "Zgjidhjet",
+    "customSoftware": "Software i personalizuar",
+    "saas": "Zhvillim SaaS",
+    "cloud": "Zgjidhje cloud",
+    "digitalTransform": "Transformim dixhital",
+    "services": "Shërbimet",
+    "mobile": "Aplikacione mobile",
+    "web": "Zhvillim web",
+    "security": "Siguria kibernetike",
+    "viewAll": "Të gjitha shërbimet",
+    "industries": "Industritë",
+    "healthcare": "Shëndetësia",
+    "finance": "Financat",
+    "viewAllIndustries": "Të gjitha industritë",
+    "resources": "Burimet",
+    "resourcesPage": "Burime dhe pyetje të shpeshta",
+    "terms": "Kushtet e përdorimit",
+    "privacy": "Politika e privatësisë",
+    "contactCol": "Kontakt",
+    "copyright": "© {year} Teraplus Solutions. Të gjitha të drejtat e rezervuara."
+  },
+  "home": {
+    "hero1Title": "Zgjidhje IT enterprise të ndërtuara për shkallëzim",
+    "hero1Sub": "Nga aplikacionet mobile te infrastruktura cloud — ofrojmë teknologji që e çon biznesin tuaj përpara.",
+    "hero1Cta": "Eksploroni shërbimet",
+    "hero2Title": "Ekselencë në zhvillimin e aplikacioneve mobile",
+    "hero2Sub": "Aplikacione native dhe cross-platform të projektuara për performancë, siguri dhe përvojë përdoruesi.",
+    "hero2Cta": "Zhvillim mobile",
+    "hero3Title": "Platforma web dhe SaaS me performancë të lartë",
+    "hero3Sub": "Faqe web moderne, aplikacione web dhe produkte SaaS të ndërtuara me teknologji të provuara.",
+    "hero3Cta": "Zgjidhje web",
+    "hero4Title": "Mbështetje IT dhe shërbime të menaxhuara",
+    "hero4Sub": "Mbështetje teknike e besueshme dhe IT i menaxhuar që ekipi juaj të fokusohet te ajo që ka rëndësi.",
+    "hero4Cta": "Merrni mbështetje",
+    "hero5Title": "Transformoni biznesin tuaj me teknologji",
+    "hero5Sub": "Konsulencë strategjike IT dhe transformim dixhital për organizata gati për inovacion.",
+    "hero5Cta": "Na kontaktoni",
+    "learnMore": "Mësoni më shumë",
+    "focusTitle": "Shërbimet kryesore",
+    "focusSubtitle": "Fushat tona kryesore të ekspertizës",
+    "projectsTitle": "Shembuj portofoli",
+    "projectsSubtitle": "Zgjidhje ilustruese në industri të ndryshme",
+    "viewProjects": "Shiko të gjitha projektet",
+    "industriesTitle": "Industritë që shërbejmë",
+    "aboutTeaser": "Rreth Teraplus Solutions",
+    "aboutText": "Jemi një kompani IT multidisciplinare që ofron software, cloud dhe shërbime mbështetjeje ndërkombëtarisht.",
+    "aboutCta": "Rreth nesh",
+    "ctaTitle": "Gati të filloni projektin tuaj?",
+    "ctaSub": "Kontaktoni ekipin tonë për të diskutuar kërkesat tuaja.",
+    "ctaButton": "Lidhuni me ne"
+  },
+  "common": {
+    "learnMore": "Mësoni më shumë",
+    "getInTouch": "Lidhuni me ne",
+    "viewAll": "Shiko të gjitha",
+    "benefits": "Përfitimet",
+    "process": "Procesi ynë",
+    "technologies": "Teknologjitë",
+    "portfolio": "Shembuj portofoli",
+    "relatedProjects": "Shembuj portofoli të lidhur",
+    "allServices": "Të gjitha shërbimet",
+    "allIndustries": "Të gjitha industritë",
+    "filterIndustry": "Industria",
+    "filterService": "Shërbimi",
+    "filterAll": "Të gjitha",
+    "noResults": "Asnjë projekt nuk përputhet me filtrat tuaj.",
+    "emailUs": "Dërgoni email",
+    "callUs": "Na telefononi",
+    "challenge": "Sfida",
+    "approach": "Qasja",
+    "outcome": "Rezultati",
+    "challenges": "Sfidat që zgjidhim",
+    "relatedServices": "Shërbime të lidhura",
+    "mission": "Misioni",
+    "vision": "Vizioni",
+    "values": "Vlerat",
+    "timeline": "Kronologjia e kompanisë",
+    "teamExpertise": "Ekipi dhe ekspertiza",
+    "ourApproach": "Qasja jonë",
+    "globalReach": "Shtrirja globale",
+    "overview": "Përmbledhje",
+    "faq": "Pyetje të shpeshta",
+    "ourProcess": "Procesi ynë",
+    "careersTitle": "Bashkohuni me ekipin tonë",
+    "careersText": "Jemi gjithmonë të interesuar për profesionistë të talentuar që ndajnë pasionin tonë për teknologjinë.",
+    "careersCta": "Na kontaktoni për karrierë",
+    "legal": "Ligjore",
+    "termsTitle": "Kushtet e përdorimit",
+    "privacyTitle": "Politika e privatësisë",
+    "lastUpdated": "Përditësuar së fundmi: qershor 2026"
+  },
+  "contact": {
+    "title": "Kontakt",
+    "subtitle": "Do të na pëlqente të dëgjonim nga ju.",
+    "general": "Pyetje të përgjithshme",
+    "legal": "Pyetje ligjore"
+  },
+  "about": {
+    "title": "Rreth nesh",
+    "subtitle": "Teraplus Solutions",
+    "teamIntro": "Ekipi ynë multidisciplinar sjell përvojë të thellë në inxhinierinë e softuerit, infrastrukturën cloud dhe operacionet IT — pa profile individuale, lëmë aftësinë tonë kolektive të flasë përmes punës që dorëzojmë."
+  },
+  "resources": {
+    "title": "Burime & FAQ",
+    "subtitle": "Përgjigje për pyetjet e zakonshme rreth punës me Teraplus Solutions"
+  },
+  "industriesPage": {
+    "subtitle": "Zgjidhje teknologjike të përshtatura për sektorin tuaj"
+  },
+  "projectsPage": {
+    "subtitle": "Shembuj të përgjithshëm të zgjidhjeve që dorëzojmë"
+  },
+  "servicesPage": {
+    "subtitle": "Zgjidhje IT gjithëpërfshirëse për biznese moderne"
+  },
+  "notFound": {
+    "title": "Faqja nuk u gjet",
+    "text": "Faqja që kërkoni nuk ekziston.",
+    "home": "Kthehu në kryefaqe"
+  }
+}

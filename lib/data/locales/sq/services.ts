@@ -1,0 +1,437 @@
+import type { ServiceContent } from "@/lib/types/content";
+import { makeProcess } from "./process";
+
+export const serviceOverrides: Record<string, Partial<ServiceContent>> = {
+  "custom-software-development": {
+    title: "Zhvillimi i Softuerit të Personalizuar",
+    tagline: "Aplikacione të përshtatura sipas mënyrës se si funksionon realisht biznesi juaj.",
+    description: [
+      "Softueri standard rrallë i përshtatet workflow-eve komplekse, kërkesave rregullatore ose diferencuesve konkurrues. Teraplus Solutions dorëzon softuer të personalizuar të projektuar specifikisht për operacionet, përdoruesit dhe strategjinë tuaj të rritjes.",
+      "Nga mjetet interne dhe platformat për klientë deri te sistemet enterprise kritike, projektojmë dhe ndërtojmë softuer që integrohet pastër me peizazhin tuaj teknologjik ekzistues duke mbetur fleksibël për ndryshime të ardhshme.",
+      "Qasja jonë thekson arkitekturë të mirëmbajtshme, dokumentacion të qartë dhe rezultate biznesi të matshme — që investimi juaj të vazhdojë të sjellë vlerë shumë pas lansimit.",
+    ],
+    benefits: [
+      { title: "Ndërtuar për Workflow-in Tuaj", description: "Softuer i formuar rreth proceseve tuaja në vend që të detyrojë ekipin të adaptohet me kufizimet e produkteve gjenerike." },
+      { title: "Arkitekturë e Shkallëzueshme", description: "Codebase modulare dhe të dokumentuara mirë, të dizajnuara për të rritur me volumin e përdoruesve dhe kërkesat e integrimit." },
+      { title: "Kohë më e Shpejtë për Vlerë", description: "Dorëzim agile me release iterativ ju lejon të validoni features herët dhe të arrini ROI më shpejt." },
+      { title: "Pronësi e Plotë", description: "Ruani kontrollin e plotë të pronësisë intelektuale, codebase dhe mjedisit të deployimit." },
+    ],
+    process: makeProcess("Zhvillimi i Softuerit të Personalizuar"),
+  },
+  "mobile-app-development": {
+    title: "Zhvillimi i Aplikacioneve Mobile",
+    tagline: "Përvoja mobile me cilësi native që angazhojnë përdoruesit dhe sjellin rezultate.",
+    description: [
+      "Aplikacionet mobile janë bërë touchpoint-e kryesore për klientët, ekipet fushore dhe partnerët. Projektojmë dhe zhvillojmë aplikacione intuitive, performante dhe të harmonizuara me brandin dhe objektivat tuaja.",
+      "Qoftë produkt consumer, zgjidhje enterprise mobility apo companion app, ekipi ynë dorëzon zhvillim mobile end-to-end nga koncepti deri te deployimi në app store.",
+      "Fokusohemi në usability, resilience offline, trajtim të sigurt të të dhënave dhe integrim analytics që investimi juaj mobile të mbështesë engagement të matshëm.",
+    ],
+    benefits: [
+      { title: "Dizajn i Qendruar te Përdoruesi", description: "Interface të krijuara përmes research dhe prototyping për adoption maksimale." },
+      { title: "Konsistencë Cross-Device", description: "Përvoja kohezive në telefon dhe tablet me layout responsive dhe konventa platforme." },
+      { title: "I Sigurt nga Dizajni", description: "Authentication, encryption dhe komunikim API i sigurt të integruar nga sprint-i i parë." },
+      { title: "Gati për App Store", description: "Mbështetje e plotë për submission, compliance review dhe menaxhim update-esh." },
+    ],
+    process: makeProcess("Zhvillimi i Aplikacioneve Mobile"),
+  },
+  "android-development": {
+    title: "Zhvillimi Android",
+    tagline: "Aplikacione Android robuste të optimizuara për platformën mobile më të madhe në botë.",
+    description: [
+      "Android fuqizon miliarda pajisje globalisht. Ndërtojmë aplikacione që performojnë besueshëm në tier-e të ndryshme pajisjesh dhe versione OS.",
+      "Specialistët tanë Android ndjekin Material Design duke personalizuar përvojat për brandin tuaj. Përdorim komponentë modernë arkitekture Android për kod të mirëmbajtshëm.",
+      "Nga MVP deri te zgjidhje enterprise mobility, dorëzojmë apps me push notifications, offline sync, biometric authentication dhe integrim backend seamless.",
+    ],
+    benefits: [
+      { title: "Arritje e Gjerë në Treg", description: "Akses në audiencën mobile më të madhe global me apps të optimizuara për ekrane dhe pajisje të ndryshme." },
+      { title: "Stack Modern Android", description: "Jetpack Compose, Kotlin coroutines dhe pattern-e arkitekture aktuale." },
+      { title: "Performancë e Optimizuar", description: "Përdorim efikas memorie, startup i shpejtë dhe animacione të qetë edhe në pajisje mid-range." },
+      { title: "Përputhshmëri Google Play", description: "Udhëzim përmes politikave Play Store, signing, staged rollouts dhe crash monitoring." },
+    ],
+    process: makeProcess("Zhvillimi Android"),
+  },
+  "ios-development": {
+    title: "Zhvillimi iOS",
+    tagline: "Aplikacione iPhone dhe iPad të poliruara që plotësojnë standardet e rrepta të Apple.",
+    description: [
+      "Përdoruesit iOS presin përvoja mobile të rafinuara, të sigurta dhe seamless. Teraplus Solutions ndërton aplikacione native iOS që shfrytëzojnë plotësisht ekosistemin Apple.",
+      "Zhvillojmë për iPhone, iPad dhe Apple Watch me Swift dhe SwiftUI, duke siguruar ndjenjë native, performancë të qetë dhe integrim me Face ID, Apple Pay dhe push notifications.",
+      "Ekipi ynë iOS menaxhon ciklin e plotë — nga App Store submission dhe TestFlight deri te analytics pas lansimit.",
+    ],
+    benefits: [
+      { title: "Përvojë Premium", description: "Interaksione native, animacione dhe accessibility features në përputhje me standardet iOS." },
+      { title: "Integrim Ekosistemi", description: "Lidhje seamless me HealthKit, CoreLocation, CloudKit dhe framework-e të tjera Apple." },
+      { title: "QA Rigoroze", description: "Testim në versione iOS dhe modele pajisjesh për sjellje konsistente para release." },
+      { title: "Ekspertizë App Store", description: "Navigim review guidelines, provisioning profiles dhe release management best practices." },
+    ],
+    process: makeProcess("Zhvillimi iOS"),
+  },
+  "cross-platform-development": {
+    title: "Zhvillim Cross-Platform",
+    tagline: "Një codebase, platforma të shumta — pa kompromis në cilësi.",
+    description: [
+      "Zhvillimi cross-platform mundëson dorëzim më të shpejtë dhe kosto më të ulët mirëmbajtjeje duke ndarë business logic dhe UI components në iOS, Android dhe web.",
+      "Vlerësojmë trade-off midis performancës native, shpejtësisë së zhvillimit dhe maintainability afatgjatë për React Native, Flutter ose qasje hibride.",
+      "Projektet tona përfshijnë shared API layers, unified CI/CD pipelines dhe refinements platform-specific ku ndjen native ka rëndësi.",
+    ],
+    benefits: [
+      { title: "Dorëzim i Shpejtuar", description: "Codebase e përbashkët redukton përpjekjen e dyfishtë dhe shpejton time-to-market." },
+      { title: "Branding Konsistent", description: "Gjuhë dizajni e unifikuar dhe feature parity në të gjitha platformat." },
+      { title: "Kosto Totale më e Ulët", description: "Një ekip dhe codebase për updates, bug fixes dhe feature rollouts." },
+      { title: "Arkitekturë Fleksibël", description: "Integrim native modules për features kritike për performancën." },
+    ],
+    process: makeProcess("Zhvillim Cross-Platform"),
+  },
+  "website-development": {
+    title: "Zhvillimi i Faqeve Web",
+    tagline: "Faqe web profesionale që vendosin besueshmëri dhe konvertojnë vizitorë.",
+    description: [
+      "Faqja juaj web është shpesh përshtypja e parë që klientët, partnerët dhe talentet kanë për organizatën tuaj. Ndërtojmë faqe të shpejta, të aksesueshme dhe visually compelling.",
+      "Nga corporate sites dhe landing pages deri te portale me përmbajtje të pasur, ekipi ynë kombinon front-end engineering modern me SEO best practices.",
+      "Integrojmë CMS, analytics dhe marketing tools që ekipi juaj të përditësojë përmbajtjen pavarësisht duke ruajtur performance dhe security standards.",
+    ],
+    benefits: [
+      { title: "Dizajn Mobile-First", description: "Layout responsive me përvoja të shkëlqyera në telefon, tablet dhe desktop." },
+      { title: "Bazë SEO", description: "Semantic markup, performancë e optimizuar dhe structured data për search visibility." },
+      { title: "CMS i Lehtë", description: "Integrim CMS që fuqizon ekipet non-technical të publikojnë efikas." },
+      { title: "Fokus Performancë", description: "Assets të optimizuara, caching strategies dhe Core Web Vitals compliance." },
+    ],
+    process: makeProcess("Zhvillimi i Faqeve Web"),
+  },
+  "web-applications": {
+    title: "Aplikacione Web",
+    tagline: "Softuer i fuqishëm browser-based për workflow-e komplekse biznesi.",
+    description: [
+      "Aplikacionet web moderne rivalizojnë softuerin desktop në aftësi duke ofruar akses universal përmes browser-it. Zhvillojmë web apps rich dhe interactive për dashboards, portals dhe SaaS products.",
+      "Ekipi ynë ndërton me component-driven architectures, real-time data sync, role-based access control dhe backend services të shkallëzueshme.",
+      "Qoftë duke zëvendësuar legacy desktop softuer apo duke lansuar produkt digital të ri, dorëzojmë aplikacione web të sigurta dhe intuitive.",
+    ],
+    benefits: [
+      { title: "Akses Universal", description: "Pa instalim — akses nga çdo browser modern dhe pajisje." },
+      { title: "Bashkëpunim Real-Time", description: "Live updates, shared workspaces dhe notification systems." },
+      { title: "Siguri Role-Based", description: "Permissions granular dhe audit trails për të dhëna sensitive dhe compliance." },
+      { title: "Deploy i Vazhdueshëm", description: "Cloud-native delivery pipelines për updates të shpeshta dhe me risk të ulët." },
+    ],
+    process: makeProcess("Aplikacione Web"),
+  },
+  "saas-development": {
+    title: "Zhvillimi SaaS",
+    tagline: "Platforma softueri subscription-ready të ndërtuara për të shkallëzuar me bazën tuaj të klientëve.",
+    description: [
+      "Software as a Service kërkon multi-tenant architecture, billing integration, onboarding flows dhe operational tooling që nga dita e parë. Teraplus Solutions specializohet në SaaS products gati për commercial launch.",
+      "Arkitekturojmë tenant isolation, usage metering, subscription management dhe admin dashboards pranë core product features.",
+      "Nga MVP validation deri te enterprise-tier feature sets, ndihmojmë founders dhe biznese të establluara të lansojnë platforma të besueshme dhe monetizable.",
+    ],
+    benefits: [
+      { title: "Arkitekturë Multi-Tenant", description: "Mjedise të sigurta dhe të izoluara për çdo klient me përdorim efikas resursesh." },
+      { title: "Integrim Billing", description: "Stripe, Paddle ose workflow-e billing me subscription tiers, trials dhe invoicing." },
+      { title: "Onboarding & Retention", description: "Guided setup flows, in-app guidance dhe analytics për reduktim churn." },
+      { title: "Dashboard Operacional", description: "Admin tools për user management, system health monitoring dhe support workflows." },
+    ],
+    process: makeProcess("Zhvillimi SaaS"),
+  },
+  "cloud-solutions": {
+    title: "Zgjidhje Cloud",
+    tagline: "Infrastrukturë cloud e shkallëzueshme dhe resilient e përshtatur për workload-et tuaja.",
+    description: [
+      "Cloud computing transformon mënyrën e deploy, scale dhe manage të teknologjisë. Dizajnojmë dhe implementojmë zgjidhje cloud në AWS, Azure dhe Google Cloud.",
+      "Shërbimet tona cloud përfshijnë migration planning, infrastructure as code, serverless architectures dhe managed services configuration.",
+      "Ju ndihmojmë të kaloni përtej lift-and-shift migrations drejt cloud-native designs që zhbllokojnë elasticity dhe global reach.",
+    ],
+    benefits: [
+      { title: "Shkallëzim Elastik", description: "Infrastrukturë auto-scaling që adaptohet me traffic spikes pa ndërhyrje manuale." },
+      { title: "Optimizim Kostoje", description: "Resources right-sized, reserved instances dhe monitoring për kontroll cloud spending." },
+      { title: "Disponueshmëri e Lartë", description: "Multi-region deployments, load balancing dhe failover strategies." },
+      { title: "Infrastructure as Code", description: "Mjedise repeatable dhe version-controlled për staging dhe production parity." },
+    ],
+    process: makeProcess("Zgjidhje Cloud"),
+  },
+  "digital-transformation": {
+    title: "Transformimi Dixhital",
+    tagline: "Modernizoni operacionet, kulturën dhe teknologjinë për një të ardhme digital-first.",
+    description: [
+      "Transformimi dixhital shkon përtej adopimit të teknologjisë — riimagjinon si organizata juaj ofron vlerë klientëve dhe operon brenda. Teraplus Solutions bashkëpunon me leadership teams për roadmaps transformimi.",
+      "Vlerësojmë proceset current-state, identifikojmë mundësi automatizimi, prioritizojmë iniciativa sipas impact dhe implementojmë platforma dhe workflow-e për ndryshim të qëndrueshëm.",
+      "Qasja jonë holistic harmonizon people, processes dhe technology për përmirësime të matshme në efficiency dhe customer experience.",
+    ],
+    benefits: [
+      { title: "Roadmapping Strategjik", description: "Iniciativa të prioritizuara me milestones, buxhete dhe expected business outcomes të qarta." },
+      { title: "Modernizim Procesesh", description: "Eliminim bottleneck-eve manuale përmes automatizimit dhe redesigned workflows." },
+      { title: "Enablement Ndryshimi", description: "Training, dokumentacion dhe komunikim stakeholder për organizational adoption." },
+      { title: "ROI i Matshëm", description: "Korniza KPI dhe reporting dashboards për të ndjekur progresin e transformimit." },
+    ],
+    process: makeProcess("Transformimi Dixhital"),
+  },
+  "it-consultancy": {
+    title: "Konsulencë IT",
+    tagline: "Udhëzim ekspert për të harmonizuar investimet teknologjike me objektivat e biznesit.",
+    description: [
+      "Vendimet teknologjike kanë implikime afatgjata për cost, agility dhe risk. Shërbimet tona IT consultancy ofrojnë këshilla independent dhe vendor-neutral për architecture, vendors dhe delivery models.",
+      "Kryejmë technology assessments, zhvillojmë IT strategies, vlerësojmë build-versus-buy dhe mbështesim procurement me technical due diligence.",
+      "Qoftë scaling rapidly, consolidating systems apo preparing for compliance audits, consultants tanë sjellin përvojë praktike cross-industry.",
+    ],
+    benefits: [
+      { title: "Këshilla Vendor-Neutral", description: "Rekomandime bazuar në kërkesat tuaja, jo në incentives të vendorëve." },
+      { title: "Reduktim Risku", description: "Identifikim i hershëm i technical debt, security gaps dhe scalability limitations." },
+      { title: "Qartësi Kostoje", description: "Analizë transparente TCO për proposed technology investments." },
+      { title: "Harmonizim Executive", description: "Komunikim i qartë i koncepteve teknike për vendime informed leadership." },
+    ],
+    process: makeProcess("Konsulencë IT"),
+  },
+  "technology-advisory": {
+    title: "Këshillim Teknologjik",
+    tagline: "Udhëzim teknologjik forward-looking për decision-makers strategjikë.",
+    description: [
+      "Peizazhi teknologjik evoluon shpejt. Shërbimet tona technology advisory ndihmojnë executives të kuptojnë emerging trends, të vlerësojnë platforma të reja dhe të planifikojnë investime.",
+      "Ofruam board-level briefings, technology radar assessments, innovation workshops dhe proof-of-concept development.",
+      "Advisory engagements përshtaten me industry context, regulatory environment dhe organizational maturity tuaj.",
+    ],
+    benefits: [
+      { title: "Analizë Trendesh", description: "Vlerësim i kuruar i teknologjive relevante duke përfshirë AI, cloud dhe integration platforms." },
+      { title: "Proof of Concept", description: "Prototipe rapid për validation feasibility para full-scale investment." },
+      { title: "Prioritizim Investimi", description: "Frameworks për ranking initiatives sipas strategic value, risk dhe resources." },
+      { title: "Briefings Executive", description: "Prezantime concise dhe business-focused për leadership dhe board stakeholders." },
+    ],
+    process: makeProcess("Këshillim Teknologjik"),
+  },
+  "business-automation": {
+    title: "Automatizim Biznesi",
+    tagline: "Eliminoni punën repetitive dhe përshpejtoni operacionet me automatizim inteligjent.",
+    description: [
+      "Proceset manuale drain productivity, introduktojnë errors dhe limit scalability. Teraplus Solutions dizajnon dhe implementon business automation që lidh sisteme dhe orchestrates workflows.",
+      "Automatizojmë document processing, approval chains, data sync, reporting dhe customer communications me custom integrations, RPA dhe workflow engines.",
+      "Çdo automation initiative fillon me process mapping dhe ROI analysis për highest-impact opportunities.",
+    ],
+    benefits: [
+      { title: "Effort Manual i Reduktuar", description: "Automated handoffs dhe data entry që kursejnë orë pune repetitive çdo javë." },
+      { title: "Më Pak Gabime", description: "Processing consistent dhe rule-based që eliminon human mistakes." },
+      { title: "Cycle Times më të Shpejta", description: "Approvals, invoicing, onboarding dhe fulfillment të përshpejtuara." },
+      { title: "Visibility Audit", description: "Logs të plota të automated actions për compliance reporting." },
+    ],
+    process: makeProcess("Automatizim Biznesi"),
+  },
+  "erp-solutions": {
+    title: "Zgjidhje ERP",
+    tagline: "Enterprise resource planning i unifikuar për finance, operations dhe supply chain.",
+    description: [
+      "Sistemet ERP centralizojnë funksione kritike biznesi — nga accounting dhe inventory deri te manufacturing dhe HR. Ndihmojmë organizatat të select, implement, customize dhe integrate ERP platforms.",
+      "Shërbimet tona ERP mbulojnë requirements analysis, data migration, module configuration, user training dhe ongoing optimization.",
+      "Deploy ERP të ri apo modernize legacy installation — minimizojmë disruption maximizing adoption across departments.",
+    ],
+    benefits: [
+      { title: "Të Dhëna të Unifikuara", description: "Single source of truth across finance, inventory, procurement dhe operations." },
+      { title: "Standardizim Procesesh", description: "Workflow-e dhe reporting konsistent në departamente dhe business units." },
+      { title: "Përputhshmëri Rregullatore", description: "Controls, audit trails dhe reporting për financial dhe industry regulations." },
+      { title: "Gati për Integrim", description: "Lidhje me CRM, e-commerce, warehouse dhe third-party systems via APIs." },
+    ],
+    process: makeProcess("Zgjidhje ERP"),
+  },
+  "crm-solutions": {
+    title: "Zgjidhje CRM",
+    tagline: "Platforma customer relationship që nxisin sales, service dhe retention.",
+    description: [
+      "Sistemet CRM janë backbone i sales pipelines, marketing campaigns dhe support operations. Teraplus Solutions implementon dhe customizes CRM platforms aligned me customer lifecycle tuaj.",
+      "Konfigurojmë lead management, opportunity tracking, segmentation, email automation dhe service desk workflows — integrated me marketing, billing dhe communication tools.",
+      "Projektet CRM theksojnë user adoption përmes intuitive configuration, role-based dashboards dhe training programs.",
+    ],
+    benefits: [
+      { title: "Visibility Pipeline", description: "Dashboards real-time me deal stages, forecasts dhe team performance metrics." },
+      { title: "Follow-Up Automatik", description: "Triggered emails, task assignments dhe reminders që mbajnë leads engaged." },
+      { title: "Pamje 360-Degree Klient", description: "History e konsoliduar interactions, purchases dhe support tickets në një profile." },
+      { title: "Harmonizim Marketing", description: "Integrim me email platforms, ad tracking dhe campaign analytics tools." },
+    ],
+    process: makeProcess("Zgjidhje CRM"),
+  },
+  "ai-integration": {
+    title: "Integrim AI",
+    tagline: "Inteligjencë artificiale praktike e integruar në produktet dhe workflow-et tuaja.",
+    description: [
+      "AI transformon si organizations analyze data, serve customers dhe automate decisions. Integrojmë AI capabilities — nga LLMs deri te predictive analytics — në existing systems dhe new products.",
+      "Shërbimet tona AI integration përfshijnë use case identification, model selection, data pipeline design, API integration, responsible AI guardrails dhe monitoring.",
+      "Fokusohemi në AI implementations practical dhe production-ready me measurable business value.",
+    ],
+    benefits: [
+      { title: "Automatizim Inteligjent", description: "AI-powered document processing, classification dhe decision support." },
+      { title: "Përvojë Klienti e Përmirësuar", description: "Conversational interfaces, personalized recommendations dhe smart search." },
+      { title: "Insights Data-Driven", description: "Predictive models dhe analytics që surface trends dhe anomalies." },
+      { title: "Praktika Responsible AI", description: "Guardrails, human oversight dhe transparency measures për safe AI deployment." },
+    ],
+    process: makeProcess("Integrim AI"),
+  },
+  "api-development": {
+    title: "Zhvillim API",
+    tagline: "API robuste dhe të dokumentuara mirë që lidhin sistemet dhe partnerët tuaj.",
+    description: [
+      "API-t janë connective tissue i modern software ecosystems. Dizajnojmë dhe zhvillojmë RESTful dhe GraphQL APIs për data exchange të sigurt dhe efikas.",
+      "API development përfshin authentication, rate limiting, versioning, comprehensive documentation dhe developer portals.",
+      "Modernizojmë legacy integrations duke wrap existing systems në clean API layers për gradual migration.",
+    ],
+    benefits: [
+      { title: "Integrim Seamless", description: "Endpoints standardized që thjeshtojnë connections midis internal dhe third-party systems." },
+      { title: "Developer Experience", description: "Documentation e qartë, SDKs dhe sandbox environments për faster partner onboarding." },
+      { title: "Security First", description: "OAuth 2.0, API keys, encryption dhe input validation për sensitive data exchanges." },
+      { title: "Performancë në Shkallë", description: "Caching, pagination dhe efficient query design për high-throughput API consumption." },
+    ],
+    process: makeProcess("Zhvillim API"),
+  },
+  "database-design": {
+    title: "Dizajn Database",
+    tagline: "Arkitekturë të dhënash e besueshme që mbështet performance, integrity dhe growth.",
+    description: [
+      "Të dhënat janë among assets më të vlefshme tuajat. Teraplus Solutions designs database schemas, migration strategies dhe optimization plans për relational, document dhe hybrid stores.",
+      "Model entities dhe relationships, define indexing strategies, implement backup/recovery dhe establish data governance aligned me compliance.",
+      "Greenfield data layers apo legacy refactoring — prioritizing integrity, query performance dhe long-term maintainability.",
+    ],
+    benefits: [
+      { title: "Performancë e Optimizuar", description: "Schemas, indexes dhe query plans efficient që maintain speed as data volumes grow." },
+      { title: "Integritet i të Dhënave", description: "Constraints, validation rules dhe transaction management për prevention corruption." },
+      { title: "Ekspertizë Migrimi", description: "Zero-downtime migration paths nga legacy databases në modern platforms." },
+      { title: "Gati për Compliance", description: "Encryption, access controls dhe retention policies për regulatory requirements." },
+    ],
+    process: makeProcess("Dizajn Database"),
+  },
+  "ui-ux-design": {
+    title: "UI/UX Design",
+    tagline: "Dizajn human-centered që e bën softuerin kompleks të thjeshtë për t'u përdorur.",
+    description: [
+      "Great software fillon me understanding users. Ekipi ynë UI/UX researches needs, maps journeys, creates wireframes/prototypes dhe delivers polished visual designs ready for development.",
+      "Apply usability heuristics, WCAG accessibility standards dhe design system principles për consistent, inclusive experiences.",
+      "Deliverables: personas, information architecture, interactive prototypes dhe developer-ready specifications.",
+    ],
+    benefits: [
+      { title: "User Research Driven", description: "Design decisions grounded në interviews, analytics dhe usability testing feedback." },
+      { title: "Interface të Aksesueshme", description: "WCAG-compliant designs për users të të gjitha abilities dhe assistive technologies." },
+      { title: "Design Systems", description: "Reusable component libraries për consistency dhe faster future development." },
+      { title: "Prototyping Rapid", description: "Interactive mockups për stakeholder validation para development investment." },
+    ],
+    process: makeProcess("UI/UX Design"),
+  },
+  devops: {
+    title: "DevOps",
+    tagline: "Delivery pipelines streamlined që ship code faster dhe more reliably.",
+    description: [
+      "DevOps practices bridge development dhe operations, enabling CI, automated testing dhe reliable deployments. Teraplus Solutions implements DevOps pipelines tailored në team structure dhe release cadence tuaj.",
+      "Configure CI/CD workflows, container orchestration, infrastructure monitoring dhe incident response procedures.",
+      "DevOps engagements include culture dhe process recommendations alongside tooling implementation.",
+    ],
+    benefits: [
+      { title: "Release më të Shpejta", description: "Automated build, test dhe deploy pipelines që reduce release cycles nga weeks në hours." },
+      { title: "Besueshmëri e Përmirësuar", description: "Automated testing, rollback capabilities dhe blue-green deployments minimize downtime." },
+      { title: "Visibility Infrastrukture", description: "Monitoring, alerting dhe logging dashboards për proactive issue detection." },
+      { title: "Efikasitet Ekipi", description: "Self-service environments dhe standardized workflows që reduce operational toil." },
+    ],
+    process: makeProcess("DevOps"),
+  },
+  "managed-it-services": {
+    title: "Shërbime IT të Menaxhuara",
+    tagline: "Menaxhim IT proaktiv që e mban teknologjinë të funksionojë pa probleme.",
+    description: [
+      "Managing IT infrastructure internally demands specialized skills, 24/7 availability dhe continuous investment. Managed IT services provide comprehensive oversight systems, networks dhe endpoints.",
+      "Proactive monitoring, patch management, backup verification, security updates dhe help desk support under predictable monthly agreements.",
+      "Managed services free internal team për strategic initiatives while we handle day-to-day operational reliability.",
+    ],
+    benefits: [
+      { title: "Monitoring Proaktiv", description: "24/7 system health checks që detect dhe resolve issues para se të impact users." },
+      { title: "Kosto të Parashikueshme", description: "Fixed monthly pricing që simplifies budgeting vs reactive break-fix models." },
+      { title: "Mirëmbajtje Sigurie", description: "Regular patching, antivirus updates dhe vulnerability remediation on schedule." },
+      { title: "Mbështetje e Dedikuar", description: "Responsive help desk me defined SLAs për incident response dhe resolution." },
+    ],
+    process: makeProcess("Shërbime IT të Menaxhuara"),
+  },
+  "technical-support": {
+    title: "Mbështetje Teknike",
+    tagline: "Help desk responsive dhe assistance teknike kur ekipi juaj ka nevojë më shumë.",
+    description: [
+      "Technology issues disrupt productivity dhe frustrate users. Teraplus Solutions provides structured technical support me defined response times, escalation paths dhe knowledge base development.",
+      "Support team handles incident triage, troubleshooting, remote assistance dhe vendor coordination across organization.",
+      "Complement internal IT teams apo fully outsourced support function, scaling coverage to match operating hours.",
+    ],
+    benefits: [
+      { title: "SLA të Përcaktuara", description: "Guaranteed response dhe resolution times based on issue severity dhe business impact." },
+      { title: "Mbështetje Multi-Channel", description: "Assistance via email, phone, chat dhe ticketing systems." },
+      { title: "Knowledge Base", description: "Documented solutions dhe self-service articles që reduce repeat incidents." },
+      { title: "Menaxhim Eskalimi", description: "Clear paths to senior engineers dhe vendor coordination për complex problems." },
+    ],
+    process: makeProcess("Mbështetje Teknike"),
+  },
+  "network-infrastructure": {
+    title: "Infrastrukturë Rrjeti",
+    tagline: "Dizajn rrjeti reliable dhe secure për modern workplaces të lidhura.",
+    description: [
+      "Network infrastructure underpins çdo digital interaction në organizatën tuaj. Design, implement dhe maintain wired/wireless networks, VPNs, firewalls dhe SD-WAN për offices, data centers dhe remote workforces.",
+      "Site surveys, capacity planning, segmentation design dhe performance optimization ensure connectivity meets business demands.",
+      "Office relocations deri multi-site expansions — secure, scalable, manageable network infrastructure.",
+    ],
+    benefits: [
+      { title: "Segmentim i Sigurt", description: "Network zones që isolate sensitive systems dhe limit lateral movement risks." },
+      { title: "Disponueshmëri e Lartë", description: "Redundant links, failover configurations dhe load balancing për uninterrupted connectivity." },
+      { title: "Akses Remote", description: "VPN dhe zero-trust solutions për secure work from any location." },
+      { title: "Optimizim Performancë", description: "QoS policies dhe bandwidth management për voice, video dhe critical applications." },
+    ],
+    process: makeProcess("Infrastrukturë Rrjeti"),
+  },
+  "server-infrastructure": {
+    title: "Infrastrukturë Serveri",
+    tagline: "Mjedise server enterprise-grade të ndërtuara për stability dhe performance.",
+    description: [
+      "Server infrastructure remains critical për applications, databases, file services dhe virtualization. Teraplus Solutions designs dhe manages on-premises, hybrid dhe cloud-based server environments.",
+      "Hardware specification, OS hardening, virtualization platforms, storage configuration dhe disaster recovery planning.",
+      "Ensure workloads run on reliable, properly sized, well-maintained foundations.",
+    ],
+    benefits: [
+      { title: "Hardware Right-Sized", description: "Capacity planning matching server resources to actual workload requirements." },
+      { title: "Konfigurime të Forcuara", description: "Security baselines, patch schedules dhe access controls për server environments." },
+      { title: "Efikasitet Virtualizimi", description: "VMware, Hyper-V ose Proxmox deployments maximizing hardware utilization." },
+      { title: "Disaster Recovery", description: "Backup, replication dhe recovery procedures tested on regular schedule." },
+    ],
+    process: makeProcess("Infrastrukturë Serveri"),
+  },
+  cybersecurity: {
+    title: "Cybersecurity",
+    tagline: "Mbrojtje gjithëpërfshirëse kundër kërcënimeve dixhitale në evoluim.",
+    description: [
+      "Cyber threats grow in sophistication dhe frequency. Teraplus Solutions delivers cybersecurity spanning risk assessment, security architecture, penetration testing dhe incident response planning.",
+      "Layered defenses: endpoint protection, network security, identity management, email filtering dhe security awareness training.",
+      "Security approach aligned me NIST dhe ISO 27001 frameworks për structured improvement paths.",
+    ],
+    benefits: [
+      { title: "Vlerësim Risku", description: "Identification dhe prioritization vulnerabilities across technology environment." },
+      { title: "Mbrojtje e Shtresuar", description: "Multiple security controls protecting endpoints, networks, applications dhe data." },
+      { title: "Mbështetje Compliance", description: "Security controls dhe documentation aligned me industry regulations." },
+      { title: "Përgatitje Incidenti", description: "Response plans, tabletop exercises dhe recovery procedures për security events." },
+    ],
+    process: makeProcess("Cybersecurity"),
+  },
+  "system-integration": {
+    title: "Integrim Sistemi",
+    tagline: "Lidhni sisteme të ndryshme në një ekosistem teknologjik të unifikuar dhe efikas.",
+    description: [
+      "Organizations accumulate software from multiple vendors, acquisitions dhe departmental purchases. System integration eliminates data silos connecting applications, databases dhe services.",
+      "Integration architectures using APIs, message queues, ETL pipelines dhe middleware platforms synchronize data reliably.",
+      "Projects include data flow mapping, error recovery, transaction health monitoring dhe dependency documentation.",
+    ],
+    benefits: [
+      { title: "Data Silos të Eliminuara", description: "Consistent, synchronized data across CRM, ERP, e-commerce dhe custom applications." },
+      { title: "Workflow-e Automatizuar", description: "Event-driven integrations triggering actions across systems without manual intervention." },
+      { title: "Duplikim i Reduktuar", description: "Single data entry points propagating updates to all connected systems." },
+      { title: "Monitoring Integrimi", description: "Dashboards dhe alerts për failed transactions, latency dhe data quality issues." },
+    ],
+    process: makeProcess("Integrim Sistemi"),
+  },
+  "maintenance-support": {
+    title: "Mirëmbajtje & Mbështetje",
+    tagline: "Mbajeni softuerin dhe sistemet healthy me ongoing care dhe updates.",
+    description: [
+      "Software dhe infrastructure require continuous attention after launch. Maintenance dhe support provide bug fixes, security patches, performance optimization dhe feature enhancements on schedule.",
+      "Establish SLAs, change management procedures dhe release calendars balancing stability me ongoing improvement.",
+      "Custom application, website apo integrated platform — ensure technology remains secure, compatible dhe aligned me user expectations.",
+    ],
+    benefits: [
+      { title: "Updates të Planifikuara", description: "Regular patch cycles për security, dependencies dhe platform compatibility." },
+      { title: "Zgjidhje Bug-esh", description: "Prioritized defect fixes me transparent tracking dhe communication." },
+      { title: "Performance Tuning", description: "Ongoing optimization queries, caching dhe resource utilization." },
+      { title: "Roadmap Përmirësimi", description: "Collaborative planning për incremental feature additions dhe improvements." },
+    ],
+    process: makeProcess("Mirëmbajtje & Mbështetje"),
+  },
+};

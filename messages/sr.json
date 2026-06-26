@@ -1,0 +1,145 @@
+{
+  "meta": {
+    "title": "Teraplus Solutions — IT rešenja i razvoj softvera",
+    "description": "Profesionalna IT rešenja: mobilne aplikacije, web razvoj, cloud, SaaS, IT podrška i konsultacije. Skoplje, Severna Makedonija."
+  },
+  "nav": {
+    "home": "Početna",
+    "services": "Usluge",
+    "projects": "Projekti",
+    "industries": "Industrije",
+    "about": "O nama",
+    "contact": "Kontakt",
+    "openMenu": "Otvori meni",
+    "closeMenu": "Zatvori meni"
+  },
+  "language": {
+    "label": "Izaberite jezik"
+  },
+  "footer": {
+    "company": "Kompanija",
+    "about": "O nama",
+    "careers": "Karijera",
+    "projects": "Projekti",
+    "contact": "Kontakt",
+    "solutions": "Rešenja",
+    "customSoftware": "Prilagođeni softver",
+    "saas": "SaaS razvoj",
+    "cloud": "Cloud rešenja",
+    "digitalTransform": "Digitalna transformacija",
+    "services": "Usluge",
+    "mobile": "Mobilne aplikacije",
+    "web": "Web razvoj",
+    "security": "Sajber bezbednost",
+    "viewAll": "Sve usluge",
+    "industries": "Industrije",
+    "healthcare": "Zdravstvo",
+    "finance": "Finansije",
+    "viewAllIndustries": "Sve industrije",
+    "resources": "Resursi",
+    "resourcesPage": "Resursi i česta pitanja",
+    "terms": "Uslovi korišćenja",
+    "privacy": "Politika privatnosti",
+    "contactCol": "Kontakt",
+    "copyright": "© {year} Teraplus Solutions. Sva prava zadržana."
+  },
+  "home": {
+    "hero1Title": "Poslovna IT rešenja spremna za rast",
+    "hero1Sub": "Od mobilnih aplikacija do cloud infrastrukture — isporučujemo tehnologiju koja pokreće vaš posao.",
+    "hero1Cta": "Istražite usluge",
+    "hero2Title": "Izvrsnost u razvoju mobilnih aplikacija",
+    "hero2Sub": "Nativne i cross-platform aplikacije projektovane za performanse, bezbednost i korisničko iskustvo.",
+    "hero2Cta": "Mobilni razvoj",
+    "hero3Title": "Web i SaaS platforme visokih performansi",
+    "hero3Sub": "Moderni sajtovi, web aplikacije i SaaS proizvodi izgrađeni proverenim tehnologijama.",
+    "hero3Cta": "Web rešenja",
+    "hero4Title": "IT podrška i upravljane usluge",
+    "hero4Sub": "Pouzdana tehnička podrška i upravljani IT kako bi vaš tim mogao da se fokusira na ono što je važno.",
+    "hero4Cta": "Zatražite podršku",
+    "hero5Title": "Transformišite posao tehnologijom",
+    "hero5Sub": "Strateško IT savetovanje i digitalna transformacija za organizacije spremne za inovacije.",
+    "hero5Cta": "Kontaktirajte nas",
+    "learnMore": "Saznajte više",
+    "focusTitle": "Osnovne usluge",
+    "focusSubtitle": "Naše ključne oblasti ekspertize",
+    "projectsTitle": "Primeri iz portfolija",
+    "projectsSubtitle": "Ilustrativna rešenja u različitim industrijama",
+    "viewProjects": "Svi projekti",
+    "industriesTitle": "Industrije koje opslužujemo",
+    "aboutTeaser": "O Teraplus Solutions",
+    "aboutText": "Mi smo multidisciplinarna IT kompanija koja isporučuje softver, cloud i usluge podrške na međunarodnom nivou.",
+    "aboutCta": "O nama",
+    "ctaTitle": "Spremni da započnete projekat?",
+    "ctaSub": "Kontaktirajte naš tim da razgovorimo o vašim zahtevima.",
+    "ctaButton": "Stupite u kontakt"
+  },
+  "common": {
+    "learnMore": "Saznajte više",
+    "getInTouch": "Stupite u kontakt",
+    "viewAll": "Pogledaj sve",
+    "benefits": "Prednosti",
+    "process": "Naš proces",
+    "technologies": "Tehnologije",
+    "portfolio": "Primeri iz portfolija",
+    "relatedProjects": "Povezani primeri iz portfolija",
+    "allServices": "Sve usluge",
+    "allIndustries": "Sve industrije",
+    "filterIndustry": "Industrija",
+    "filterService": "Usluga",
+    "filterAll": "Sve",
+    "noResults": "Nijedan projekat ne odgovara vašim filterima.",
+    "emailUs": "Pošaljite email",
+    "callUs": "Pozovite nas",
+    "challenge": "Izazov",
+    "approach": "Pristup",
+    "outcome": "Rezultat",
+    "challenges": "Izazovi koje rešavamo",
+    "relatedServices": "Povezane usluge",
+    "mission": "Misija",
+    "vision": "Vizija",
+    "values": "Vrednosti",
+    "timeline": "Hronologija kompanije",
+    "teamExpertise": "Tim i ekspertiza",
+    "ourApproach": "Naš pristup",
+    "globalReach": "Globalni domet",
+    "overview": "Pregled",
+    "faq": "Često postavljana pitanja",
+    "ourProcess": "Naš proces",
+    "careersTitle": "Pridružite se našem timu",
+    "careersText": "Uvek smo zainteresovani za talentovane profesionalce koji dele našu strast prema tehnologiji.",
+    "careersCta": "Kontaktirajte nas za karijeru",
+    "legal": "Pravne informacije",
+    "termsTitle": "Uslovi korišćenja",
+    "privacyTitle": "Politika privatnosti",
+    "lastUpdated": "Poslednje ažuriranje: jun 2026"
+  },
+  "contact": {
+    "title": "Kontakt",
+    "subtitle": "Voleli bismo da čujemo od vas.",
+    "general": "Opšta pitanja",
+    "legal": "Pravna pitanja"
+  },
+  "about": {
+    "title": "O nama",
+    "subtitle": "Teraplus Solutions",
+    "teamIntro": "Naš multidisciplinarni tim donosi duboko iskustvo u softverskom inženjerstvu, cloud infrastrukturi i IT operacijama — bez individualnih profila, prepustimo našim kolektivnim sposobnostima da govore kroz rad koji isporučujemo."
+  },
+  "resources": {
+    "title": "Resursi i FAQ",
+    "subtitle": "Odgovori na česta pitanja o saradnji sa Teraplus Solutions"
+  },
+  "industriesPage": {
+    "subtitle": "Tehnološka rešenja prilagođena vašem sektoru"
+  },
+  "projectsPage": {
+    "subtitle": "Generalizovani primeri rešenja koja isporučujemo"
+  },
+  "servicesPage": {
+    "subtitle": "Sveobuhvatna IT rešenja za moderne poslovne subjekte"
+  },
+  "notFound": {
+    "title": "Stranica nije pronađena",
+    "text": "Stranica koju tražite ne postoji.",
+    "home": "Nazad na početnu"
+  }
+}

@@ -1,26 +1,76 @@
 @import "tailwindcss";
 
+@font-face {
+  font-family: "Varino";
+  src: url("/fonts/Varino.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --intel-primary: #0071c5;
+  --intel-primary-hover: #0068b5;
+  --intel-primary-active: #005a9e;
+  --intel-royal: #044dd4;
+  --intel-midnight: #000f28;
+  --intel-text: #000f28;
+  --intel-text-muted: #4a4a4a;
+  --intel-text-light: #ffffff;
+  --intel-bg: #ffffff;
+  --intel-bg-alt: #f3f3f3;
+  --intel-border: #d1d1d6;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-intel-primary: var(--intel-primary);
+  --color-intel-primary-hover: var(--intel-primary-hover);
+  --color-intel-midnight: var(--intel-midnight);
+  --color-intel-text: var(--intel-text);
+  --color-intel-muted: var(--intel-text-muted);
+  --color-intel-bg-alt: var(--intel-bg-alt);
+  --color-intel-border: var(--intel-border);
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-varino: "Varino", sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
   }
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--intel-bg);
+  color: var(--intel-text);
+  font-family: var(--font-sans);
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.5s ease-out, transform 0.5s ease-out;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
 }

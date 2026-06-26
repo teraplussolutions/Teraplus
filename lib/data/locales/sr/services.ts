@@ -1,0 +1,437 @@
+import type { ServiceContent } from "@/lib/types/content";
+import { makeProcess } from "./process";
+
+export const serviceOverrides: Record<string, Partial<ServiceContent>> = {
+  "custom-software-development": {
+    title: "Razvoj prilagođenog softvera",
+    tagline: "Aplikacije prilagođene načinu na koji vaše poslovanje zaista funkcioniše.",
+    description: [
+      "Gotov softver retko odgovara složenim workflow-ima, regulatornim zahtevima ili konkurentskim prednostima. Teraplus Solutions isporučuje prilagođeni softver projektovan specifično za vaše operacije, korisnike i strategiju rasta.",
+      "Od internih alata i korisničkih platformi do misijskih enterprise sistema, dizajniramo i gradimo softver koji se čisto integriše u postojeći tehnološki pejzaž ostajući fleksibilan za buduće promene.",
+      "Naš pristup naglašava održivu arhitekturu, jasnu dokumentaciju i merljive poslovne rezultate — tako da vaša investicija nastavlja da donosi vrednost dugo posle pokretanja.",
+    ],
+    benefits: [
+      { title: "Napravljeno za vaš workflow", description: "Softver oblikovan oko vaših procesa umesto da prisiljava tim da se prilagodi generičkim ograničenjima proizvoda." },
+      { title: "Skalabilna arhitektura", description: "Modularne, dobro dokumentovane code baze dizajnirane da rastu sa obimom korisnika i zahtevima integracije." },
+      { title: "Brži time-to-value", description: "Agilna isporuka sa iterativnim release-ovima omogućava ranu validaciju funkcija i brži ROI." },
+      { title: "Potpuno vlasništvo", description: "Zadržavate potpunu kontrolu nad intelektualnom svojinom, code base-om i deployment okruženjem." },
+    ],
+    process: makeProcess("Razvoj prilagođenog softvera"),
+  },
+  "mobile-app-development": {
+    title: "Razvoj mobilnih aplikacija",
+    tagline: "Mobilna iskustva native kvaliteta koja angažuju korisnike i donose rezultate.",
+    description: [
+      "Mobilne aplikacije postale su primarne tačke kontakta za kupce, terenske timove i partnere. Dizajniramo i razvijamo mobilne aplikacije intuitivne, performantne i usklađene sa vašim brendom i poslovnim ciljevima.",
+      "Bilo da vam treba consumer proizvod, enterprise mobility rešenje ili companion app, naš tim isporučuje end-to-end mobilni razvoj od koncepta do app store deployment-a.",
+      "Fokusiramo se na upotrebljivost, offline otpornost, sigurno rukovanje podacima i analytics integraciju.",
+    ],
+    benefits: [
+      { title: "Dizajn usmeren ka korisniku", description: "Interfejsi kreirani kroz istraživanje i prototipiranje za maksimalnu adopciju." },
+      { title: "Konzistentnost na uređajima", description: "Kohezivna iskustva na telefonu i tabletu sa responzivnim layout-ima." },
+      { title: "Sigurnost od dizajna", description: "Autentifikacija, enkripcija i sigurna API komunikacija ugrađeni od prvog sprinta." },
+      { title: "Spremno za app store", description: "Potpuna podrška za submission, compliance review i upravljanje update-ima." },
+    ],
+    process: makeProcess("Razvoj mobilnih aplikacija"),
+  },
+  "android-development": {
+    title: "Android razvoj",
+    tagline: "Robusne Android aplikacije optimizovane za najveću mobilnu platformu na svetu.",
+    description: [
+      "Android pokreće milijarde uređaja širom sveta. Gradimo Android aplikacije koje pouzdano rade na različitim nivoima uređaja i verzijama OS-a.",
+      "Naši Android specijalisti prate Material Design smernice prilagođavajući iskustva vašem brendu. Koristimo moderne Android arhitekturalne komponente.",
+      "Od MVP do enterprise mobility rešenja, isporučujemo aplikacije sa push notifikacijama, offline sync-om i biometric autentifikacijom.",
+    ],
+    benefits: [
+      { title: "Širok doseg tržišta", description: "Pristup najvećoj globalnoj mobilnoj publici sa aplikacijama optimizovanim za različite ekrane." },
+      { title: "Moderan Android stack", description: "Jetpack Compose, Kotlin coroutines i aktuelni arhitekturalni pattern-i." },
+      { title: "Optimizovane performanse", description: "Efikasna upotreba memorije, brzo pokretanje i glatke animacije čak i na mid-range uređajima." },
+      { title: "Google Play usklađenost", description: "Vođenje kroz Play Store politike, signing, staged rollouts i crash monitoring." },
+    ],
+    process: makeProcess("Android razvoj"),
+  },
+  "ios-development": {
+    title: "iOS razvoj",
+    tagline: "Upečatljive iPhone i iPad aplikacije koje ispunjavaju Apple-ove rigorozne standarde.",
+    description: [
+      "iOS korisnici očekuju rafinirana, sigurna i besprekorna mobilna iskustva. Teraplus Solutions gradi native iOS aplikacije koje iskorišćavaju puni Apple ekosistem.",
+      "Razvijamo za iPhone, iPad i Apple Watch koristeći Swift i SwiftUI, obezbeđujući native osećaj i integraciju sa Face ID, Apple Pay i push notifikacijama.",
+      "Naš iOS tim pokriva ceo lifecycle — od App Store submission-a do post-launch analytics-a.",
+    ],
+    benefits: [
+      { title: "Premium korisničko iskustvo", description: "Native interakcije, animacije i accessibility funkcije u skladu sa iOS standardima." },
+      { title: "Integracija ekosistema", description: "Besprekorna veza sa HealthKit, CoreLocation, CloudKit i drugim Apple framework-ima." },
+      { title: "Rigorozno QA", description: "Testiranje na iOS verzijama i modelima uređaja pre release-a." },
+      { title: "App Store ekspertiza", description: "Navigacija review smernicama, provisioning profilima i release management praksama." },
+    ],
+    process: makeProcess("iOS razvoj"),
+  },
+  "cross-platform-development": {
+    title: "Cross-platform razvoj",
+    tagline: "Jedna code baza, više platformi — bez kompromisa u kvalitetu.",
+    description: [
+      "Cross-platform razvoj omogućava bržu isporuku i niže troškove održavanja deljenjem business logike i UI komponenti preko iOS, Android i web-a.",
+      "Procenjujemo trade-off između native performansi, brzine razvoja i dugoročne održivosti za React Native, Flutter ili hibridne pristupe.",
+      "Naši cross-platform projekti uključuju shared API slojeve, unified CI/CD pipeline-ove i platform-specific dorade.",
+    ],
+    benefits: [
+      { title: "Ubrzana isporuka", description: "Deljena code baza smanjuje dupli rad i ubrzava time-to-market." },
+      { title: "Konzistentan brending", description: "Ujedinjeni dizajn jezik i feature parity na svim platformama." },
+      { title: "Niži ukupni trošak", description: "Jedan tim i code baza za update-e, bug fix-ove i feature rollout-e." },
+      { title: "Fleksibilna arhitektura", description: "Native modul integracija za performance-critical funkcije." },
+    ],
+    process: makeProcess("Cross-platform razvoj"),
+  },
+  "website-development": {
+    title: "Razvoj veb-sajtova",
+    tagline: "Profesionalni sajtovi koji grade kredibilitet i konvertuju posetioce.",
+    description: [
+      "Vaš sajt je često prvi utisak klijenata, partnera i talenata o vašoj organizaciji. Gradimo brze, pristupačne i vizuelno ubedljive sajtove koji jasno komuniciraju vašu vrednosnu ponudu.",
+      "Od korporativnih sajtova i landing stranica do content-rich portala, naš web tim kombinuje moderan front-end engineering sa SEO best practices.",
+      "Integrišemo CMS, analytics i marketing alate da vaš tim može nezavisno ažurirati sadržaj uz održavanje performansi i sigurnosti.",
+    ],
+    benefits: [
+      { title: "Mobile-first dizajn", description: "Responzivni layout-i sa odličnim iskustvom na telefonima, tabletima i desktop-ima." },
+      { title: "SEO osnova", description: "Semantička markup, optimizovane performanse i structured data za search vidljivost." },
+      { title: "Lako CMS upravljanje", description: "CMS integracija koja omogućava netehničkim timovima efikasno objavljivanje." },
+      { title: "Fokus na performanse", description: "Optimizovani asset-i, caching strategije i Core Web Vitals usklađenost." },
+    ],
+    process: makeProcess("Razvoj veb-sajtova"),
+  },
+  "web-applications": {
+    title: "Veb aplikacije",
+    tagline: "Moćan browser-based softver za složene poslovne workflow-e.",
+    description: [
+      "Moderne web aplikacije rivaliziraju desktop softverom u mogućnostima dok nude univerzalan pristup kroz bilo koji browser. Razvijamo rich, interaktivne web aplikacije za dashboard-e, portale i SaaS proizvode.",
+      "Naš tim gradi sa component-driven arhitekturama, real-time sinhronizacijom podataka, role-based access control-om i skalabilnim backend servisima.",
+      "Bilo da zamenjujete legacy desktop softver ili lansirate novi digitalni proizvod, isporučujemo sigurne i intuitivne web aplikacije.",
+    ],
+    benefits: [
+      { title: "Univerzalan pristup", description: "Bez instalacije — pristup sa bilo kog modernog browser-a i uređaja." },
+      { title: "Real-time saradnja", description: "Live update-i, deljeni radni prostori i notification sistemi." },
+      { title: "Role-based sigurnost", description: "Granularne dozvole i audit tragovi za zaštitu osetljivih podataka." },
+      { title: "Kontinuirani deployment", description: "Cloud-native delivery pipeline-i za česte, niskorizične update-e." },
+    ],
+    process: makeProcess("Veb aplikacije"),
+  },
+  "saas-development": {
+    title: "SaaS razvoj",
+    tagline: "Subscription-ready softverske platforme izgrađene da skaliraju sa vašom korisničkom bazom.",
+    description: [
+      "Software as a Service zahteva multi-tenant arhitekturu, billing integraciju, onboarding tokove i operativne alate od prvog dana. Teraplus Solutions specijalizovan je za SaaS proizvode spremne za komercijalno pokretanje.",
+      "Arhitekturamo tenant izolaciju, usage metering, subscription management i admin dashboard-e pored core product funkcija.",
+      "Od MVP validacije do enterprise-tier feature setova, pomažemo SaaS founder-ima i etabliranim biznisima da lansiraju pouzdane, monetizovane platforme.",
+    ],
+    benefits: [
+      { title: "Multi-tenant arhitektura", description: "Sigurna, izolovana okruženja za svakog kupca sa efikasnom upotrebom resursa." },
+      { title: "Billing integracija", description: "Stripe, Paddle ili custom billing workflow-i sa subscription tier-ovima i invoicing-om." },
+      { title: "Onboarding i retention", description: "Guided setup tokovi, in-app guidance i analytics za smanjenje churn-a." },
+      { title: "Operativni dashboard-i", description: "Admin alati za user management, system health monitoring i support workflow-e." },
+    ],
+    process: makeProcess("SaaS razvoj"),
+  },
+  "cloud-solutions": {
+    title: "Cloud rešenja",
+    tagline: "Skalabilna, otporna cloud infrastruktura prilagođena vašim workload-ovima.",
+    description: [
+      "Cloud computing transformiše način deploy-ovanja, skaliranja i upravljanja tehnologijom. Dizajniramo i implementiramo cloud rešenja na AWS, Azure i Google Cloud.",
+      "Naše cloud usluge uključuju migration planiranje, infrastructure as code, serverless arhitekture i managed services konfiguraciju.",
+      "Pomažemo vam da pređete sa lift-and-shift migracija na cloud-native dizajne koji otključavaju elasticnost i globalni doseg.",
+    ],
+    benefits: [
+      { title: "Elastična skalabilnost", description: "Auto-scaling infrastruktura koja se prilagođava traffic spike-ovima bez ručne intervencije." },
+      { title: "Optimizacija troškova", description: "Right-sized resursi, reserved instances i monitoring za kontrolu cloud troškova." },
+      { title: "Visoka dostupnost", description: "Multi-region deployment-i, load balancing i failover strategije." },
+      { title: "Infrastructure as Code", description: "Ponovljiva, version-controlled okruženja za staging i production parity." },
+    ],
+    process: makeProcess("Cloud rešenja"),
+  },
+  "digital-transformation": {
+    title: "Digitalna transformacija",
+    tagline: "Modernizujte operacije, kulturu i tehnologiju za digital-first budućnost.",
+    description: [
+      "Digitalna transformacija prevazilazi usvajanje tehnologije — reimaginira kako vaša organizacija isporučuje vrednost kupcima i radi interno. Teraplus Solutions partneri sa leadership timovima za transformation roadmap-e.",
+      "Procenjujemo current-state procese, identifikujemo automation prilike, prioritizujemo inicijative po impact-u i implementiramo platforme i workflow-e za održivu promenu.",
+      "Naš holistički pristup usklađuje ljude, procese i tehnologiju za merljiva poboljšanja u efikasnosti i customer experience-u.",
+    ],
+    benefits: [
+      { title: "Strateški roadmap", description: "Prioritizovane inicijative sa jasnim milestone-ima, budžetima i očekivanim poslovnim ishodima." },
+      { title: "Modernizacija procesa", description: "Eliminacija manual bottleneck-ova kroz automatizaciju i redesigned workflow-e." },
+      { title: "Change enablement", description: "Obuka, dokumentacija i stakeholder komunikacija za organizacionu adopciju." },
+      { title: "Merljiv ROI", description: "KPI okviri i reporting dashboard-i za praćenje napretka transformacije." },
+    ],
+    process: makeProcess("Digitalna transformacija"),
+  },
+  "it-consultancy": {
+    title: "IT konsalting",
+    tagline: "Stručno vođenje za usklađivanje tehnoloških investicija sa poslovnim ciljevima.",
+    description: [
+      "Tehnološke odluke nose dugoročne implikacije za troškove, agilnost i rizik. Naše IT konsalting usluge pružaju nezavisne, vendor-neutral savete za arhitekturu, vendore i delivery modele.",
+      "Sprovodimo technology assessments, razvijamo IT strategije, procenjujemo build-versus-buy odluke i podržavamo procurement sa technical due diligence-om.",
+      "Bilo da brzo skalirate, konsolidujete sisteme ili se pripremate za compliance audit-e, naši konsultanti donose praktično iskustvo kroz industrije.",
+    ],
+    benefits: [
+      { title: "Vendor-neutral saveti", description: "Preporuke zasnovane na vašim zahtevima, ne na vendor incentivima." },
+      { title: "Smanjenje rizika", description: "Rana identifikacija technical debt-a, security gap-ova i scalability ograničenja." },
+      { title: "Jasnoća troškova", description: "Transparentna TCO analiza za predložene tehnološke investicije." },
+      { title: "Executive usklađenost", description: "Jasna komunikacija tehničkih koncepata za informisano leadership odlučivanje." },
+    ],
+    process: makeProcess("IT konsalting"),
+  },
+  "technology-advisory": {
+    title: "Tehnološko savetovanje",
+    tagline: "Forward-looking tehnološko vođenje za strateške donosioce odluka.",
+    description: [
+      "Tehnološki pejzaž brzo evoluira. Naše technology advisory usluge pomažu executive-ima da razumeju emerging trendove, procene nove platforme i planiraju investicije.",
+      "Pružamo board-level briefings, technology radar assessments, innovation radionice i proof-of-concept razvoj.",
+      "Advisory angažmani prilagođeni su vašem industry kontekstu, regulatornom okruženju i organizacionoj zrelosti.",
+    ],
+    benefits: [
+      { title: "Analiza trendova", description: "Kurirana procena relevantnih tehnologija uključujući AI, cloud i integration platforme." },
+      { title: "Proof of Concept", description: "Brzi prototipovi za validaciju izvodljivosti pre full-scale investicije." },
+      { title: "Prioritizacija investicija", description: "Okviri za rangiranje inicijativa po strateškoj vrednosti, riziku i resursima." },
+      { title: "Executive briefings", description: "Koncizne, business-fokusirane prezentacije za leadership i board stakeholder-e." },
+    ],
+    process: makeProcess("Tehnološko savetovanje"),
+  },
+  "business-automation": {
+    title: "Poslovna automatizacija",
+    tagline: "Eliminišite repetitivan rad i ubrzajte operacije inteligentnom automatizacijom.",
+    description: [
+      "Manualni procesi troše produktivnost, uvode greške i ograničavaju skalabilnost. Teraplus Solutions dizajnira i implementira business automation rešenja koja povezuju sisteme i orkestriraju workflow-e.",
+      "Automatizujemo document processing, approval chain-ove, data sync, reporting i customer komunikacije koristeći custom integracije, RPA i workflow engine-e.",
+      "Svaka automation inicijativa počinje process mapping-om i ROI analizom za highest-impact prilike.",
+    ],
+    benefits: [
+      { title: "Smanjen manualni trud", description: "Automated handoff-i i data entry koji štede sate repetitivnog rada nedeljno." },
+      { title: "Manje grešaka", description: "Konzistentna, rule-based obrada koja eliminiše ljudske greške u rutinskim zadacima." },
+      { title: "Brži ciklusi", description: "Ubrzani approval-i, invoicing, onboarding i fulfillment kroz streamlined workflow-e." },
+      { title: "Audit vidljivost", description: "Potpuni logovi automated akcija za compliance reporting i process improvement." },
+    ],
+    process: makeProcess("Poslovna automatizacija"),
+  },
+  "erp-solutions": {
+    title: "ERP rešenja",
+    tagline: "Ujedinjeno enterprise resource planning za finansije, operacije i supply chain.",
+    description: [
+      "ERP sistemi centralizuju kritične poslovne funkcije — od accounting-a i inventara do manufacturing-a i HR-a. Pomažemo organizacijama da selektuju, implementiraju, prilagode i integrišu ERP platforme.",
+      "Naše ERP usluge pokrivaju requirements analysis, data migration, module configuration, user training i ongoing optimization.",
+      "Deploy novog ERP-a ili modernizacija legacy instalacije — minimiziramo disruption maksimizirajući adopciju kroz departmane.",
+    ],
+    benefits: [
+      { title: "Ujedinjeni podaci", description: "Single source of truth kroz finansije, inventar, procurement i operacije." },
+      { title: "Standardizacija procesa", description: "Konzistentni workflow-i i reporting kroz departmane i business unit-e." },
+      { title: "Regulatorna usklađenost", description: "Built-in kontrole, audit tragovi i reporting za finansijske i industrijske propise." },
+      { title: "Spremno za integraciju", description: "Veze sa CRM, e-commerce, warehouse i third-party sistemima preko API-ja." },
+    ],
+    process: makeProcess("ERP rešenja"),
+  },
+  "crm-solutions": {
+    title: "CRM rešenja",
+    tagline: "Customer relationship platforme koje pokreću prodaju, servis i retention.",
+    description: [
+      "CRM sistemi su backbone sales pipeline-a, marketing kampanja i support operacija. Teraplus Solutions implementira i prilagođava CRM platforme usklađene sa vašim customer lifecycle-om.",
+      "Konfigurišemo lead management, opportunity tracking, customer segmentation, email automation i service desk workflow-e — integrisano sa marketing, billing i communication alatima.",
+      "Naši CRM projekti naglašavaju user adoption kroz intuitivnu konfiguraciju, role-based dashboard-e i training programe.",
+    ],
+    benefits: [
+      { title: "Pipeline vidljivost", description: "Real-time dashboard-i sa deal stage-ovima, forecast-ima i team performance metrikama." },
+      { title: "Automatizovan follow-up", description: "Triggered email-ovi, task assignment-i i podsetnici koji drže lead-ove angažovanim." },
+      { title: "360-stepeni pogled na kupca", description: "Konsolidovana istorija interakcija, kupovina i support tiketa u jednom profilu." },
+      { title: "Marketing usklađenost", description: "Integracija sa email platformama, ad tracking-om i campaign analytics alatima." },
+    ],
+    process: makeProcess("CRM rešenja"),
+  },
+  "ai-integration": {
+    title: "AI integracija",
+    tagline: "Praktična veštačka inteligencija ugrađena u vaše proizvode i workflow-e.",
+    description: [
+      "AI transformiše kako organizacije analiziraju podatke, servisiraju kupce i automatizuju odluke. Integrišemo AI mogućnosti — od large language modela do predictive analytics — u postojeće sisteme i nove proizvode.",
+      "Naše AI integration usluge uključuju use case identifikaciju, model selection, data pipeline dizajn, API integraciju, responsible AI guardrails i monitoring.",
+      "Fokusiramo se na praktične, production-ready AI implementacije sa merljivom poslovnom vrednošću.",
+    ],
+    benefits: [
+      { title: "Inteligentna automatizacija", description: "AI-powered document processing, klasifikacija i decision support za složene zadatke." },
+      { title: "Poboljšano korisničko iskustvo", description: "Conversational interfejsi, personalizovane preporuke i smart search mogućnosti." },
+      { title: "Data-driven uvidi", description: "Predictive modeli i analytics koji otkrivaju trendove i anomalije u operativnim podacima." },
+      { title: "Responsible AI prakse", description: "Guardrails, human oversight i transparency mere za sigurno AI deployment." },
+    ],
+    process: makeProcess("AI integracija"),
+  },
+  "api-development": {
+    title: "API razvoj",
+    tagline: "Robusni, dobro dokumentovani API-ji koji povezuju vaše sisteme i partnere.",
+    description: [
+      "API-ji su connective tissue modernih softverskih ekosistema. Dizajniramo i razvijamo RESTful i GraphQL API-je za sigurnu, efikasnu razmenu podataka.",
+      "API razvoj uključuje autentifikaciju, rate limiting, versioning strategije, sveobuhvatnu dokumentaciju i developer portale.",
+      "Modernizujemo legacy integracije wrap-ovanjem postojećih sistema u clean API slojeve za postepenu migraciju.",
+    ],
+    benefits: [
+      { title: "Besprekorna integracija", description: "Standardizovani endpoint-i koji pojednostavljuju veze između internih i third-party sistema." },
+      { title: "Developer experience", description: "Jasna dokumentacija, SDK-ovi i sandbox okruženja za brži partner onboarding." },
+      { title: "Security first", description: "OAuth 2.0, API ključevi, enkripcija i input validacija za zaštitu osetljivih razmena podataka." },
+      { title: "Performanse u velikom obimu", description: "Caching, paginacija i efikasan query dizajn za high-throughput API potrošnju." },
+    ],
+    process: makeProcess("API razvoj"),
+  },
+  "database-design": {
+    title: "Dizajn baze podataka",
+    tagline: "Pouzdana data arhitektura koja podržava performanse, integritet i rast.",
+    description: [
+      "Podaci su među vašim najvrednijim asset-ima. Teraplus Solutions dizajnira database šeme, migration strategije i optimization planove za relational, document i hybrid data store-ove.",
+      "Modelujemo entitete i relacije, definišemo indexing strategije, implementiramo backup/recovery procedure i uspostavljamo data governance prakse.",
+      "Greenfield data slojevi ili legacy refactoring — prioritet su integritet podataka, query performanse i dugoročna održivost.",
+    ],
+    benefits: [
+      { title: "Optimizovane performanse", description: "Efikasne šeme, indeksi i query planovi koji održavaju brzinu kako rastu obimi podataka." },
+      { title: "Integritet podataka", description: "Constraints, validation pravila i transaction management za sprečavanje korupcije." },
+      { title: "Migration ekspertiza", description: "Zero-downtime migration putanje sa legacy baza na moderne platforme." },
+      { title: "Spremno za compliance", description: "Enkripcija, access kontrole i retention politike za regulatorne zahteve." },
+    ],
+    process: makeProcess("Dizajn baze podataka"),
+  },
+  "ui-ux-design": {
+    title: "UI/UX dizajn",
+    tagline: "Human-centered dizajn koji čini složen softver jednostavnim za korišćenje.",
+    description: [
+      "Odličan softver počinje razumevanjem korisnika. Naš UI/UX tim istražuje potrebe, mapira journey-e, kreira wireframe-ove i prototipove i isporučuje polished visual dizajne spremne za razvoj.",
+      "Primenjujemo usability heuristike, WCAG accessibility standarde i design system principe za konzistentna, inkluzivna iskustva.",
+      "Deliverable-i uključuju user persone, information architecture, interaktivne prototipove i developer-ready specifikacije.",
+    ],
+    benefits: [
+      { title: "Vođeno istraživanjem korisnika", description: "Design odluke zasnovane na intervjuima, analytics-u i usability testing feedback-u." },
+      { title: "Pristupačni interfejsi", description: "WCAG-compliant dizajni koji služe korisnicima svih sposobnosti i assistive tehnologija." },
+      { title: "Design sistemi", description: "Reusable component biblioteke za konzistentnost i brži budući razvoj." },
+      { title: "Brzo prototipiranje", description: "Interaktivni mockup-i za stakeholder validaciju pre development investicije." },
+    ],
+    process: makeProcess("UI/UX dizajn"),
+  },
+  devops: {
+    title: "DevOps",
+    tagline: "Pojednostavljeni delivery pipeline-i koji isporučuju kod brže i pouzdanije.",
+    description: [
+      "DevOps prakse povezuju development i operations, omogućavajući continuous integration, automated testing i pouzdane deployment-e. Teraplus Solutions implementira DevOps pipeline-e prilagođene vašem timu i release cadence-u.",
+      "Konfigurišemo CI/CD workflow-e, container orchestration, infrastructure monitoring i incident response procedure.",
+      "DevOps angažmani uključuju culture i process preporuke pored tooling implementacije.",
+    ],
+    benefits: [
+      { title: "Brži release-i", description: "Automated build, test i deploy pipeline-i koji skraćuju release cikluse sa nedelja na sate." },
+      { title: "Poboljšana pouzdanost", description: "Automated testing, rollback mogućnosti i blue-green deployment-i minimiziraju downtime." },
+      { title: "Infrastrukturna vidljivost", description: "Monitoring, alerting i logging dashboard-i za proaktivno otkrivanje problema." },
+      { title: "Efikasnost tima", description: "Self-service okruženja i standardizovani workflow-i koji smanjuju operativni toil." },
+    ],
+    process: makeProcess("DevOps"),
+  },
+  "managed-it-services": {
+    title: "Managed IT usluge",
+    tagline: "Proaktivno IT upravljanje koje održava vašu tehnologiju glatko u radu.",
+    description: [
+      "Interno upravljanje IT infrastrukturom zahteva specijalizovane veštine, 24/7 dostupnost i kontinuiranu investiciju. Naše managed IT usluge pružaju sveobuhvatan nadzor sistema, mreža i endpoint-a.",
+      "Nudimo proaktivni monitoring, patch management, backup verifikaciju, security update-e i help desk podršku pod predvidivim mesečnim ugovorima.",
+      "Managed usluge oslobađaju vaš interni tim za strateške inicijative dok mi upravljamo svakodnevnom operativnom pouzdanošću.",
+    ],
+    benefits: [
+      { title: "Proaktivni monitoring", description: "24/7 provere zdravlja sistema koje otkrivaju i rešavaju probleme pre nego što utiču na korisnike." },
+      { title: "Predvidivi troškovi", description: "Fiksna mesečna cena koja pojednostavljuje budžetiranje u odnosu na reaktivne break-fix modele." },
+      { title: "Security održavanje", description: "Redovno patch-ovanje, antivirus update-i i vulnerability remediation po rasporedu." },
+      { title: "Posvećena podrška", description: "Responzivan help desk sa definisanim SLA-ovima za incident response i resolution." },
+    ],
+    process: makeProcess("Managed IT usluge"),
+  },
+  "technical-support": {
+    title: "Tehnička podrška",
+    tagline: "Responzivan help desk i tehnička pomoć kada vam je timu najpotrebnija.",
+    description: [
+      "Tehnološki problemi ometaju produktivnost i frustriraju korisnike. Teraplus Solutions pruža strukturiranu tehničku podršku sa definisanim response time-ovima, escalation putanjama i knowledge base razvojem.",
+      "Naš support tim rešava incident triage, troubleshooting, remote assistance i koordinaciju sa vendor-ima.",
+      "Dopunjujemo interne IT timove ili služimo kao potpuno outsourced support funkcija, skalirajući pokrivenost prema radnom vremenu.",
+    ],
+    benefits: [
+      { title: "Definisani SLA-ovi", description: "Garantovani response i resolution time-ovi na osnovu ozbiljnosti problema i poslovnog uticaja." },
+      { title: "Multi-channel podrška", description: "Pomoć putem email-a, telefona, chata i ticketing sistema." },
+      { title: "Knowledge base", description: "Dokumentovana rešenja i self-service članci koji smanjuju ponavljajuće incidente." },
+      { title: "Escalation management", description: "Jasne putanje ka senior inženjerima i vendor koordinacija za složene probleme." },
+    ],
+    process: makeProcess("Tehnička podrška"),
+  },
+  "network-infrastructure": {
+    title: "Mrežna infrastruktura",
+    tagline: "Pouzdan, siguran mrežni dizajn za povezana moderna radna okruženja.",
+    description: [
+      "Mrežna infrastruktura je temelj svake digitalne interakcije u vašoj organizaciji. Dizajniramo, implementiramo i održavamo wired i wireless mreže, VPN-ove, firewall-ove i SD-WAN rešenja.",
+      "Naši mrežni inženjeri sprovode site surveys, capacity planning, segmentation dizajn i performance optimization.",
+      "Od office relocations do multi-site ekspanzija — sigurna, skalabilna, upravljiva mrežna infrastruktura.",
+    ],
+    benefits: [
+      { title: "Sigurna segmentacija", description: "Mrežne zone koje izoluju osetljive sisteme i ograničavaju lateral movement rizike." },
+      { title: "Visoka dostupnost", description: "Redundantne veze, failover konfiguracije i load balancing za neprekidnu konektivnost." },
+      { title: "Remote pristup", description: "VPN i zero-trust rešenja za siguran rad sa bilo koje lokacije." },
+      { title: "Optimizacija performansi", description: "QoS politike i bandwidth management za voice, video i kritične aplikacije." },
+    ],
+    process: makeProcess("Mrežna infrastruktura"),
+  },
+  "server-infrastructure": {
+    title: "Serverska infrastruktura",
+    tagline: "Enterprise-grade serverska okruženja izgrađena za stabilnost i performanse.",
+    description: [
+      "Serverska infrastruktura ostaje kritična za aplikacije, baze podataka, file servise i virtualizaciju. Teraplus Solutions dizajnira i upravlja on-premises, hybrid i cloud-based serverskim okruženjima.",
+      "Hardware specifikacija, OS hardening, virtualization platforme, storage konfiguracija i disaster recovery planiranje.",
+      "Obezbeđujemo da workload-ovi rade na pouzdanim, pravilno dimenzionisanim i dobro održavanim temeljima.",
+    ],
+    benefits: [
+      { title: "Pravilno dimenzionisan hardware", description: "Capacity planning koji usklađuje server resurse sa stvarnim workload zahtevima." },
+      { title: "Ojačane konfiguracije", description: "Security baseline-i, patch rasporedi i access kontrole za serverska okruženja." },
+      { title: "Efikasnost virtualizacije", description: "VMware, Hyper-V ili Proxmox deployment-i koji maksimizuju iskorišćenje hardware-a." },
+      { title: "Disaster recovery", description: "Backup, replikacija i recovery procedure testirane po redovnom rasporedu." },
+    ],
+    process: makeProcess("Serverska infrastruktura"),
+  },
+  cybersecurity: {
+    title: "Cybersecurity",
+    tagline: "Sveobuhvatna zaštita od evoluirajućih digitalnih pretnji.",
+    description: [
+      "Cyber pretnje rastu u sofisticiranosti i učestalosti. Teraplus Solutions isporučuje cybersecurity usluge obuhvatajući risk assessment, security arhitekturu, penetration testing i incident response planiranje.",
+      "Implementiramo layered odbranu uključujući endpoint zaštitu, mrežnu sigurnost, identity management, email filtering i security awareness obuku.",
+      "Naš security pristup usklađen je sa NIST i ISO 27001 okvirima za strukturirane puteve poboljšanja.",
+    ],
+    benefits: [
+      { title: "Risk assessment", description: "Identifikacija i prioritizacija ranjivosti kroz vaše tehnološko okruženje." },
+      { title: "Slojevita odbrana", description: "Višestruke security kontrole koje štite endpoint-e, mreže, aplikacije i podatke." },
+      { title: "Compliance podrška", description: "Security kontrole i dokumentacija usklađena sa industrijskim propisima i standardima." },
+      { title: "Incident preparedness", description: "Response planovi, tabletop vežbe i recovery procedure za security događaje." },
+    ],
+    process: makeProcess("Cybersecurity"),
+  },
+  "system-integration": {
+    title: "Integracija sistema",
+    tagline: "Povežite različite sisteme u ujedinjen, efikasan tehnološki ekosistem.",
+    description: [
+      "Organizacije akumuliraju softver od više vendor-a, akvizicija i departmanskih kupovina. System integration eliminiše data silos-e povezujući aplikacije, baze podataka i servise u kohezivne workflow-e.",
+      "Dizajniramo integration arhitekture koristeći API-je, message queue-ove, ETL pipeline-e i middleware platforme koje pouzdano sinhronizuju podatke.",
+      "Integration projekti uključuju mapiranje data flow-ova, error recovery, monitoring zdravlja transakcija i dokumentaciju zavisnosti.",
+    ],
+    benefits: [
+      { title: "Eliminisani data silos-i", description: "Konzistentni, sinhronizovani podaci kroz CRM, ERP, e-commerce i custom aplikacije." },
+      { title: "Automatizovani workflow-i", description: "Event-driven integracije koje pokreću akcije kroz sisteme bez manual intervencije." },
+      { title: "Smanjena duplikacija", description: "Jedinstvene tačke unosa podataka koje propagiraju update-e u sve povezane sisteme." },
+      { title: "Integration monitoring", description: "Dashboard-i i alert-i za neuspele transakcije, latency i data quality probleme." },
+    ],
+    process: makeProcess("Integracija sistema"),
+  },
+  "maintenance-support": {
+    title: "Održavanje i podrška",
+    tagline: "Održavajte softver i sisteme zdravim sa kontinuiranom negom i update-ima.",
+    description: [
+      "Softver i infrastruktura zahtevaju kontinuiranu pažnju posle pokretanja. Naše maintenance i support usluge pružaju bug fix-ove, security patch-eve, performance optimization i feature enhancements po rasporedu.",
+      "Uspostavljamo SLA-ove, change management procedure i release kalendare koji balansiraju stabilnost sa potrebom za ongoing improvement.",
+      "Bilo custom aplikacija, sajt ili integrisana platforma — obezbeđujemo da tehnologija ostane sigurna, kompatibilna i usklađena sa očekivanjima korisnika.",
+    ],
+    benefits: [
+      { title: "Planirani update-i", description: "Redovni patch ciklusi za sigurnost, dependencies i platform kompatibilnost." },
+      { title: "Rešavanje bug-ova", description: "Prioritizovani defect fix-ovi sa transparentnim tracking-om i komunikacijom." },
+      { title: "Performance tuning", description: "Kontinuirana optimizacija query-ja, caching-a i iskorišćenja resursa." },
+      { title: "Enhancement roadmap", description: "Kolaborativno planiranje inkrementalnih feature dodataka i poboljšanja." },
+    ],
+    process: makeProcess("Održavanje i podrška"),
+  },
+};

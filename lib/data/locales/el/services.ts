@@ -1,0 +1,437 @@
+import type { ServiceContent } from "@/lib/types/content";
+import { makeProcess } from "./process";
+
+export const serviceOverrides: Record<string, Partial<ServiceContent>> = {
+  "custom-software-development": {
+    title: "Ανάπτυξη Προσαρμοσμένου Λογισμικού",
+    tagline: "Εφαρμογές προσαρμοσμένες στον τρόπο που λειτουργεί πραγματικά η επιχείρησή σας.",
+    description: [
+      "Το έτοιμο λογισμικό σπάνια ταιριάζει σε σύνθετες ροές εργασίας, ρυθμιστικές απαιτήσεις ή ανταγωνιστικά πλεονεκτήματα. Η Teraplus Solutions παραδίδει προσαρμοσμένο λογισμικό σχεδιασμένο ειδικά για τις λειτουργίες, τους χρήστες και τη στρατηγική ανάπτυξής σας.",
+      "Από εσωτερικά εργαλεία και πλατφόρμες προς πελάτες έως κρίσιμα enterprise συστήματα, σχεδιάζουμε και κατασκευάζουμε λογισμικό που ενσωματώνεται καθαρά στο υπάρχον τεχνολογικό σας περιβάλλον παραμένοντας ευέλικτο για μελλοντικές αλλαγές.",
+      "Η προσέγγισή μας τονίζει maintainable αρχιτεκτονική, σαφή τεκμηρίωση και μετρήσιμα επιχειρηματικά αποτελέσματα — ώστε η επένδυσή σας να συνεχίζει να αποδίδει αξία πολύ μετά την εκκίνηση.",
+    ],
+    benefits: [
+      { title: "Φτιαγμένο για τη Ροή σας", description: "Λογισμικό διαμορφωμένο γύρω από τις διαδικασίες σας αντί να αναγκάζει την ομάδα σας να προσαρμοστεί σε γενικά προϊόντα." },
+      { title: "Επεκτάσιμη Αρχιτεκτονική", description: "Modular, καλά τεκμηριωμένες codebases σχεδιασμένες να αναπτύσσονται με όγκο χρηστών, εύρος features και απαιτήσεις integration." },
+      { title: "Ταχύτερο Time to Value", description: "Agile παράδοση με επαναληπτικές κυκλοφορίες σας επιτρέπει να επικυρώνετε features νωρίς και να επιτυγχάνετε ROI συντομότερα." },
+      { title: "Πλήρης Ιδιοκτησία", description: "Διατηρείτε πλήρη έλεγχο της πνευματικής σας ιδιοκτησίας, codebase και περιβάλλοντος deployment." },
+    ],
+    process: makeProcess("Ανάπτυξη Προσαρμοσμένου Λογισμικού"),
+  },
+  "mobile-app-development": {
+    title: "Ανάπτυξη Mobile Εφαρμογών",
+    tagline: "Mobile εμπειρίες native ποιότητας που εμπλέκουν χρήστες και οδηγούν αποτελέσματα.",
+    description: [
+      "Οι mobile εφαρμογές έχουν γίνει κύρια touchpoints για πελάτες, field teams και συνεργάτες. Σχεδιάζουμε και αναπτύσσουμε mobile apps που είναι διαισθητικές, αποδοτικές και ευθυγραμμισμένες με το brand και τους επιχειρηματικούς σας στόχους.",
+      "Είτε χρειάζεστε consumer product, enterprise mobility λύση ή companion app για υπάρχουσα πλατφόρμα, η ομάδα μας παραδίδει end-to-end mobile development από concept μέχρι app store deployment.",
+      "Εστιάζουμε σε usability, offline resilience, ασφαλή διαχείριση δεδομένων και analytics integration ώστε η mobile επένδυσή σας να υποστηρίζει μετρήσιμο engagement και επιχειρησιακή αποδοτικότητα.",
+    ],
+    benefits: [
+      { title: "User-Centered Design", description: "Interfaces σχεδιασμένα μέσω research και prototyping για μέγιστη adoption και task completion rates." },
+      { title: "Cross-Device Consistency", description: "Συνεκτικές εμπειρίες σε phone και tablet με responsive layouts και platform conventions." },
+      { title: "Secure by Design", description: "Authentication, encryption και ασφαλής API επικοινωνία ενσωματωμένα από το πρώτο sprint." },
+      { title: "App Store Ready", description: "Πλήρης υποστήριξη για submission, compliance review και ongoing update management σε major app stores." },
+    ],
+    process: makeProcess("Ανάπτυξη Mobile Εφαρμογών"),
+  },
+  "android-development": {
+    title: "Ανάπτυξη Android",
+    tagline: "Robust Android εφαρμογές βελτιστοποιημένες για τη μεγαλύτερη mobile πλατφόρμα παγκοσμίως.",
+    description: [
+      "Το Android τροφοδοτεί δισεκατομμύρια συσκευές παγκοσμίως, καθιστώντας το απαραίτητο για οργανισμούς που χρειάζονται ευρεία reach σε diverse hardware και αγορές. Κατασκευάζουμε Android εφαρμογές που perform reliably σε device tiers και OS versions.",
+      "Οι Android ειδικοί μας ακολουθούν Material Design guidelines της Google προσαρμόζοντας εμπειρίες στο brand identity και τις προσδοκίες χρηστών. Αξιοποιούμε σύγχρονα Android architecture components για maintainable, testable code.",
+      "Από MVPs έως enterprise-grade mobility λύσεις, παραδίδουμε Android apps με push notifications, offline sync, biometric authentication και seamless backend integration.",
+    ],
+    benefits: [
+      { title: "Ευρεία Αγορά", description: "Πρόσβαση στο μεγαλύτερο global mobile audience με apps βελτιστοποιημένα για varied screen sizes και device capabilities." },
+      { title: "Σύγχρονο Android Stack", description: "Jetpack Compose, Kotlin coroutines και current architecture patterns για responsive, maintainable apps." },
+      { title: "Βελτιστοποιημένη Απόδοση", description: "Efficient memory usage, fast startup times και smooth animations ακόμα και σε mid-range συσκευές." },
+      { title: "Google Play Compliance", description: "Καθοδήγηση μέσω Play Store policies, signing, staged rollouts και crash monitoring setup." },
+    ],
+    process: makeProcess("Ανάπτυξη Android"),
+  },
+  "ios-development": {
+    title: "Ανάπτυξη iOS",
+    tagline: "Κομψές εφαρμογές iPhone και iPad που πληρούν τα απαιτητικά standards της Apple.",
+    description: [
+      "Οι iOS χρήστες απαιτούν refined, secure και seamless mobile εμπειρίες. Η Teraplus Solutions κατασκευάζει native iOS εφαρμογές που αξιοποιούν πλήρως το οικοσύστημα Apple ενώ παραδίδουν την αξιοπιστία που απαιτεί η επιχείρησή σας.",
+      "Αναπτύσσουμε για iPhone, iPad και Apple Watch με Swift και SwiftUI, εξασφαλίζοντας native feel, smooth performance και integration με Face ID, Apple Pay και push notifications.",
+      "Η iOS ομάδα μας χειρίζεται τον πλήρη κύκλο — από App Store submission και TestFlight beta distribution έως post-launch analytics και feature iteration.",
+    ],
+    benefits: [
+      { title: "Premium User Experience", description: "Native interactions, animations και accessibility features ευθυγραμμισμένα με iOS design standards." },
+      { title: "Ecosystem Integration", description: "Seamless σύνδεση με HealthKit, CoreLocation, CloudKit και άλλα Apple frameworks όταν χρειάζεται." },
+      { title: "Αυστηρή QA", description: "Testing σε iOS versions και device models για consistent behavior πριν την κυκλοφορία." },
+      { title: "App Store Expertise", description: "Navigation review guidelines, provisioning profiles και release management best practices." },
+    ],
+    process: makeProcess("Ανάπτυξη iOS"),
+  },
+  "cross-platform-development": {
+    title: "Cross-Platform Ανάπτυξη",
+    tagline: "Μία codebase, πολλαπλές πλατφόρμες — χωρίς συμβιβασμούς στην ποιότητα.",
+    description: [
+      "Η cross-platform ανάπτυξη επιτρέπει ταχύτερη παράδοση και χαμηλότερο κόστος συντήρησης μοιράζοντας business logic και UI components σε iOS, Android και web. Η Teraplus Solutions σας βοηθά να επιλέξετε και να υλοποιήσετε το σωστό framework.",
+      "Αξιολογούμε trade-offs μεταξύ native performance, development velocity και long-term maintainability για React Native, Flutter ή hybrid προσεγγίσεις.",
+      "Τα cross-platform projects μας περιλαμβάνουν shared API layers, unified CI/CD pipelines και platform-specific refinements όπου η native αίσθηση έχει σημασία.",
+    ],
+    benefits: [
+      { title: "Επιταχυμένη Παράδοση", description: "Shared codebase μειώνει duplicate effort και επιταχύνει time-to-market σε mobile πλατφόρμες." },
+      { title: "Συνεπές Branding", description: "Unified design language και feature parity σε όλες τις target πλατφόρμες." },
+      { title: "Χαμηλότερο TCO", description: "Μία ομάδα και codebase για updates, bug fixes και feature rollouts σε πλατφόρμες." },
+      { title: "Ευέλικτη Αρχιτεκτονική", description: "Native module integration για performance-critical ή platform-specific features." },
+    ],
+    process: makeProcess("Cross-Platform Ανάπτυξη"),
+  },
+  "website-development": {
+    title: "Ανάπτυξη Ιστοσελίδων",
+    tagline: "Επαγγελματικές ιστοσελίδες που εδραιώνουν αξιοπιστία και μετατρέπουν επισκέπτες.",
+    description: [
+      "Η ιστοσελίδα σας είναι συχνά η πρώτη εντύπωση που έχουν πελάτες, συνεργάτες και ταλέντα για τον οργανισμό σας. Κατασκευάζουμε γρήγορες, προσβάσιμες και visually compelling ιστοσελίδες που επικοινωνούν σαφώς την value proposition σας.",
+      "Από corporate sites και landing pages έως content-rich portals, η web ομάδα μας συνδυάζει σύγχρονο front-end engineering με SEO best practices και responsive design.",
+      "Ενσωματώνουμε CMS, analytics και marketing tools ώστε η ομάδα σας να ενημερώνει περιεχόμενο ανεξάρτητα διατηρώντας performance και security standards.",
+    ],
+    benefits: [
+      { title: "Mobile-First Design", description: "Responsive layouts με excellent εμπειρίες σε phones, tablets και desktops." },
+      { title: "SEO Foundation", description: "Semantic markup, optimized performance και structured data για search visibility." },
+      { title: "Εύκολο CMS", description: "CMS integration που ενδυναμώνει non-technical teams να δημοσιεύουν αποτελεσματικά." },
+      { title: "Performance Focused", description: "Optimized assets, caching strategies και Core Web Vitals compliance για fast load times." },
+    ],
+    process: makeProcess("Ανάπτυξη Ιστοσελίδων"),
+  },
+  "web-applications": {
+    title: "Web Εφαρμογές",
+    tagline: "Ισχυρό browser-based λογισμικό για σύνθετες επιχειρηματικές ροές εργασίας.",
+    description: [
+      "Οι σύγχρονες web εφαρμογές ανταγωνίζονται desktop λογισμικό σε δυνατότητες προσφέροντας universal access μέσω browser. Αναπτύσσουμε rich, interactive web apps για dashboards, portals, SaaS products και internal operations tools.",
+      "Η ομάδα μας κατασκευάζει με component-driven architectures, real-time data sync, role-based access control και scalable backend services.",
+      "Είτε αντικαθιστάτε legacy desktop λογισμικό είτε λανσάρετε νέο digital product, παραδίδουμε web εφαρμογές ασφαλείς, αποδοτικές και intuitive για daily users.",
+    ],
+    benefits: [
+      { title: "Universal Access", description: "Χωρίς installation — πρόσβαση από κάθε modern browser και συσκευή." },
+      { title: "Real-Time Collaboration", description: "Live updates, shared workspaces και notification systems που κρατούν teams synchronized." },
+      { title: "Role-Based Security", description: "Granular permissions και audit trails για προστασία sensitive data και compliance." },
+      { title: "Continuous Deployment", description: "Cloud-native delivery pipelines για frequent, low-risk updates χωρίς user disruption." },
+    ],
+    process: makeProcess("Web Εφαρμογές"),
+  },
+  "saas-development": {
+    title: "Ανάπτυξη SaaS",
+    tagline: "Subscription-ready software πλατφόρμες built to scale με την customer base σας.",
+    description: [
+      "Το Software as a Service απαιτεί multi-tenant architecture, billing integration, onboarding flows και operational tooling από day one. Η Teraplus Solutions ειδικεύεται σε SaaS products έτοιμα για commercial launch και sustained growth.",
+      "Αρχιτεκτονούμε tenant isolation, usage metering, subscription management και admin dashboards δίπλα στα core product features.",
+      "Από MVP validation έως enterprise-tier feature sets, βοηθάμε SaaS founders και established businesses να λανσάρουν reliable, monetizable πλατφόρμες.",
+    ],
+    benefits: [
+      { title: "Multi-Tenant Architecture", description: "Ασφαλή, isolated environments για κάθε πελάτη με efficient resource utilization." },
+      { title: "Billing Integration", description: "Stripe, Paddle ή custom billing workflows με subscription tiers, trials και invoicing." },
+      { title: "Onboarding & Retention", description: "Guided setup flows, in-app guidance και analytics για μείωση churn και faster activation." },
+      { title: "Operational Dashboards", description: "Admin tools για user management, system health monitoring και support workflows." },
+    ],
+    process: makeProcess("Ανάπτυξη SaaS"),
+  },
+  "cloud-solutions": {
+    title: "Cloud Λύσεις",
+    tagline: "Scalable, resilient cloud υποδομή προσαρμοσμένη στα workloads σας.",
+    description: [
+      "Το cloud computing μεταμορφώνει τον τρόπο deploy, scale και manage τεχνολογίας. Σχεδιάζουμε και υλοποιούμε cloud λύσεις σε AWS, Azure και Google Cloud balancing performance, cost και operational simplicity.",
+      "Οι cloud υπηρεσίες μας περιλαμβάνουν migration planning, infrastructure as code, serverless architectures και managed services configuration.",
+      "Σας βοηθάμε να προχωρήσετε πέρα από lift-and-shift migrations προς cloud-native designs που ξεκλειδώνουν elasticity, global reach και improved disaster recovery.",
+    ],
+    benefits: [
+      { title: "Elastic Scalability", description: "Auto-scaling infrastructure που προσαρμόζεται σε traffic spikes χωρίς manual intervention." },
+      { title: "Cost Optimization", description: "Right-sized resources, reserved instances και monitoring για έλεγχο cloud spending." },
+      { title: "High Availability", description: "Multi-region deployments, load balancing και failover strategies για business continuity." },
+      { title: "Infrastructure as Code", description: "Repeatable, version-controlled environments για consistent staging και production parity." },
+    ],
+    process: makeProcess("Cloud Λύσεις"),
+  },
+  "digital-transformation": {
+    title: "Ψηφιακός Μετασχηματισμός",
+    tagline: "Εκσυγχρονίστε λειτουργίες, κουλτούρα και τεχνολογία για digital-first μέλλον.",
+    description: [
+      "Ο ψηφιακός μετασχηματισμός ξεπερνά την υιοθέτηση τεχνολογίας — επαναφαντάζει πώς ο οργανισμός σας παρέχει αξία σε πελάτες και λειτουργεί εσωτερικά. Η Teraplus Solutions συνεργάζεται με leadership teams για roadmaps μετασχηματισμού.",
+      "Αξιολογούμε current-state processes, εντοπίζουμε automation opportunities, προτεραιοποιούμε initiatives κατά impact και υλοποιούμε platforms και workflows για sustainable change.",
+      "Η holistic προσέγγισή μας ευθυγραμμίζει people, processes και technology για μετρήσιμες βελτιώσεις σε efficiency, customer experience και competitive positioning.",
+    ],
+    benefits: [
+      { title: "Strategic Roadmapping", description: "Προτεραιοποιημένα initiatives με σαφή milestones, budgets και expected business outcomes." },
+      { title: "Process Modernization", description: "Εξάλειψη manual bottlenecks μέσω automation, integration και redesigned workflows." },
+      { title: "Change Enablement", description: "Training, documentation και stakeholder communication για organizational adoption." },
+      { title: "Μετρήσιμο ROI", description: "KPI frameworks και reporting dashboards για παρακολούθηση progress μετασχηματισμού." },
+    ],
+    process: makeProcess("Ψηφιακός Μετασχηματισμός"),
+  },
+  "it-consultancy": {
+    title: "IT Συμβουλευτική",
+    tagline: "Εξειδικευμένη καθοδήγηση για ευθυγράμμιση τεχνολογικών επενδύσεων με επιχειρηματικούς στόχους.",
+    description: [
+      "Οι τεχνολογικές αποφάσεις έχουν long-term επιπτώσεις σε cost, agility και risk. Οι IT consultancy υπηρεσίες μας παρέχουν independent, vendor-neutral συμβουλές για architecture, vendors και delivery models.",
+      "Διεξάγουμε technology assessments, αναπτύσσουμε IT strategies, αξιολογούμε build-versus-buy και υποστηρίζουμε procurement με technical due diligence.",
+      "Είτε κλιμακώνετε ρapidly, ενοποιείτε systems ή προετοιμάζεστε για compliance audits, οι consultants μας φέρνουν practical experience across industries.",
+    ],
+    benefits: [
+      { title: "Vendor-Neutral Advice", description: "Συστάσεις βασισμένες στις απαιτήσεις σας, όχι σε vendor incentives." },
+      { title: "Risk Reduction", description: "Early identification technical debt, security gaps και scalability limitations." },
+      { title: "Cost Clarity", description: "Διαφανής TCO analysis για proposed technology investments." },
+      { title: "Executive Alignment", description: "Σαφής επικοινωνία τεχνικών concepts για informed leadership decisions." },
+    ],
+    process: makeProcess("IT Συμβουλευτική"),
+  },
+  "technology-advisory": {
+    title: "Τεχνολογική Συμβουλευτική",
+    tagline: "Forward-looking τεχνολογική καθοδήγηση για strategic decision-makers.",
+    description: [
+      "Το τεχνολογικό τοπίο εξελίσσεται ρapidly. Οι technology advisory υπηρεσίες μας βοηθούν executives να κατανοούν emerging trends, να αξιολογούν νέες πλατφόρμες και να σχεδιάζουν investments.",
+      "Παρέχουμε board-level briefings, technology radar assessments, innovation workshops και proof-of-concept development.",
+      "Advisory engagements προσαρμόζονται στο industry context, regulatory environment και organizational maturity σας.",
+    ],
+    benefits: [
+      { title: "Trend Analysis", description: "Curated assessment relevant τεχνολογιών συμπεριλαμβανομένων AI, cloud και integration platforms." },
+      { title: "Proof of Concept", description: "Rapid prototypes για validation feasibility πριν full-scale investment." },
+      { title: "Investment Prioritization", description: "Frameworks για ranking initiatives κατά strategic value, risk και resources." },
+      { title: "Executive Briefings", description: "Σύντομες, business-focused παρουσιάσεις για leadership και board stakeholders." },
+    ],
+    process: makeProcess("Τεχνολογική Συμβουλευτική"),
+  },
+  "business-automation": {
+    title: "Αυτοματοποίηση Επιχειρήσεων",
+    tagline: "Εξαλείψτε repetitive εργασία και επιταχύνετε operations με intelligent automation.",
+    description: [
+      "Manual processes drain productivity, εισάγουν errors και περιορίζουν scalability. Η Teraplus Solutions σχεδιάζει και υλοποιεί business automation που συνδέει systems, orchestrates workflows και απελευθερώνει teams.",
+      "Automatize document processing, approval chains, data sync, reporting και customer communications με custom integrations, RPA και workflow engines.",
+      "Κάθε automation initiative ξεκινά με process mapping και ROI analysis για highest-impact opportunities.",
+    ],
+    benefits: [
+      { title: "Μειωμένη Manual Effort", description: "Automated handoffs και data entry που εξοικονομούν ώρες repetitive εργασίας εβδομαδιαίως." },
+      { title: "Λιγότερα Σφάλματα", description: "Consistent, rule-based processing που εξαλείφει human mistakes σε routine tasks." },
+      { title: "Ταχύτεροι Cycle Times", description: "Accelerated approvals, invoicing, onboarding και fulfillment μέσω streamlined workflows." },
+      { title: "Audit Visibility", description: "Complete logs automated actions για compliance reporting και process improvement." },
+    ],
+    process: makeProcess("Αυτοματοποίηση Επιχειρήσεων"),
+  },
+  "erp-solutions": {
+    title: "ERP Λύσεις",
+    tagline: "Unified enterprise resource planning για finance, operations και supply chain.",
+    description: [
+      "Τα ERP συστήματα κεντralize critical business functions — από accounting και inventory έως manufacturing και HR. Βοηθάμε organizations να select, implement, customize και integrate ERP platforms.",
+      "Οι ERP υπηρεσίες μας καλύπτουν requirements analysis, data migration, module configuration, user training και ongoing optimization.",
+      "Είτε deploy νέο ERP είτε modernize legacy installation, ελαχιστοποιούμε disruption maximizing adoption across departments.",
+    ],
+    benefits: [
+      { title: "Unified Data", description: "Single source of truth across finance, inventory, procurement και operations." },
+      { title: "Process Standardization", description: "Consistent workflows και reporting across departments και business units." },
+      { title: "Regulatory Compliance", description: "Built-in controls, audit trails και reporting για financial και industry regulations." },
+      { title: "Integration Ready", description: "Connections σε CRM, e-commerce, warehouse και third-party systems via APIs." },
+    ],
+    process: makeProcess("ERP Λύσεις"),
+  },
+  "crm-solutions": {
+    title: "CRM Λύσεις",
+    tagline: "Customer relationship πλατφόρμες που οδηγούν sales, service και retention.",
+    description: [
+      "Τα CRM συστήματα είναι backbone sales pipelines, marketing campaigns και support operations. Η Teraplus Solutions implements και customizes CRM platforms aligned με customer lifecycle σας.",
+      "Configure lead management, opportunity tracking, segmentation, email automation και service desk workflows — integrated με marketing, billing και communication tools.",
+      "Τα CRM projects μας emphasize user adoption μέσω intuitive configuration, role-based dashboards και training programs.",
+    ],
+    benefits: [
+      { title: "Pipeline Visibility", description: "Real-time dashboards με deal stages, forecasts και team performance metrics." },
+      { title: "Automated Follow-Up", description: "Triggered emails, task assignments και reminders που κρατούν leads engaged." },
+      { title: "360-Degree Customer View", description: "Consolidated history interactions, purchases και support tickets σε ένα profile." },
+      { title: "Marketing Alignment", description: "Integration με email platforms, ad tracking και campaign analytics tools." },
+    ],
+    process: makeProcess("CRM Λύσεις"),
+  },
+  "ai-integration": {
+    title: "Ενσωμάτωση AI",
+    tagline: "Practical artificial intelligence embedded σε products και workflows σας.",
+    description: [
+      "Η AI μετασχηματίζει πώς organizations analyze data, serve customers και automate decisions. Ενσωματώνουμε AI capabilities — από LLMs έως predictive analytics — σε existing systems και new products.",
+      "Οι AI integration υπηρεσίες μας περιλαμβάνουν use case identification, model selection, data pipeline design, API integration, responsible AI guardrails και monitoring.",
+      "Εστιάζουμε σε practical, production-ready AI implementations με measurable business value.",
+    ],
+    benefits: [
+      { title: "Intelligent Automation", description: "AI-powered document processing, classification και decision support για complex tasks." },
+      { title: "Enhanced Customer Experience", description: "Conversational interfaces, personalized recommendations και smart search capabilities." },
+      { title: "Data-Driven Insights", description: "Predictive models και analytics που surface trends και anomalies σε operational data." },
+      { title: "Responsible AI Practices", description: "Guardrails, human oversight και transparency measures για safe AI deployment." },
+    ],
+    process: makeProcess("Ενσωμάτωση AI"),
+  },
+  "api-development": {
+    title: "Ανάπτυξη API",
+    tagline: "Robust, well-documented APIs που συνδέουν systems και partners σας.",
+    description: [
+      "Τα APIs είναι connective tissue modern software ecosystems. Σχεδιάζουμε και αναπτύσσουμε RESTful και GraphQL APIs για secure, efficient data exchange.",
+      "Η API development περιλαμβάνει authentication, rate limiting, versioning, comprehensive documentation και developer portals.",
+      "Modernize legacy integrations wrapping existing systems σε clean API layers για gradual migration.",
+    ],
+    benefits: [
+      { title: "Seamless Integration", description: "Standardized endpoints που απλοποιούν connections μεταξύ internal και third-party systems." },
+      { title: "Developer Experience", description: "Clear documentation, SDKs και sandbox environments για faster partner onboarding." },
+      { title: "Security First", description: "OAuth 2.0, API keys, encryption και input validation για sensitive data exchanges." },
+      { title: "Performance at Scale", description: "Caching, pagination και efficient query design για high-throughput API consumption." },
+    ],
+    process: makeProcess("Ανάπτυξη API"),
+  },
+  "database-design": {
+    title: "Σχεδιασμός Βάσεων Δεδομένων",
+    tagline: "Reliable data architecture που υποστηρίζει performance, integrity και growth.",
+    description: [
+      "Τα data είναι among τα πιο valuable assets σας. Η Teraplus Solutions designs database schemas, migration strategies και optimization plans για relational, document και hybrid stores.",
+      "Model entities και relationships, define indexing strategies, implement backup/recovery και establish data governance aligned με compliance.",
+      "Greenfield data layers ή legacy refactoring — prioritizing integrity, query performance και long-term maintainability.",
+    ],
+    benefits: [
+      { title: "Optimized Performance", description: "Efficient schemas, indexes και query plans που maintain speed καθώς data volumes grow." },
+      { title: "Data Integrity", description: "Constraints, validation rules και transaction management για prevention corruption." },
+      { title: "Migration Expertise", description: "Zero-downtime migration paths από legacy databases σε modern platforms." },
+      { title: "Compliance Ready", description: "Encryption, access controls και retention policies για regulatory requirements." },
+    ],
+    process: makeProcess("Σχεδιασμός Βάσεων Δεδομένων"),
+  },
+  "ui-ux-design": {
+    title: "UI/UX Design",
+    tagline: "Human-centered design που κάνει complex software simple to use.",
+    description: [
+      "Great software ξεκινά understanding users. Η UI/UX ομάδα μας researches needs, maps journeys, creates wireframes/prototypes και delivers polished visual designs ready for development.",
+      "Apply usability heuristics, WCAG accessibility standards και design system principles για consistent, inclusive experiences.",
+      "Deliverables: personas, information architecture, interactive prototypes και developer-ready specifications.",
+    ],
+    benefits: [
+      { title: "User Research Driven", description: "Design decisions grounded σε interviews, analytics και usability testing feedback." },
+      { title: "Accessible Interfaces", description: "WCAG-compliant designs για users όλων των abilities και assistive technologies." },
+      { title: "Design Systems", description: "Reusable component libraries για consistency και faster future development." },
+      { title: "Rapid Prototyping", description: "Interactive mockups για stakeholder validation πριν development investment." },
+    ],
+    process: makeProcess("UI/UX Design"),
+  },
+  devops: {
+    title: "DevOps",
+    tagline: "Streamlined delivery pipelines που ship code faster και more reliably.",
+    description: [
+      "DevOps practices bridge development και operations, enabling CI, automated testing και reliable deployments. Η Teraplus Solutions implements DevOps pipelines tailored στο team structure και release cadence σας.",
+      "Configure CI/CD workflows, container orchestration, infrastructure monitoring και incident response procedures.",
+      "DevOps engagements include culture και process recommendations alongside tooling implementation.",
+    ],
+    benefits: [
+      { title: "Faster Releases", description: "Automated build, test και deploy pipelines που reduce release cycles από weeks σε hours." },
+      { title: "Improved Reliability", description: "Automated testing, rollback capabilities και blue-green deployments minimize downtime." },
+      { title: "Infrastructure Visibility", description: "Monitoring, alerting και logging dashboards για proactive issue detection." },
+      { title: "Team Efficiency", description: "Self-service environments και standardized workflows που reduce operational toil." },
+    ],
+    process: makeProcess("DevOps"),
+  },
+  "managed-it-services": {
+    title: "Managed IT Services",
+    tagline: "Proactive IT management που keeps technology running smoothly.",
+    description: [
+      "Managing IT infrastructure internally demands specialized skills, 24/7 availability και continuous investment. Managed IT services provide comprehensive oversight systems, networks και endpoints.",
+      "Proactive monitoring, patch management, backup verification, security updates και help desk support under predictable monthly agreements.",
+      "Managed services free internal team για strategic initiatives while we handle day-to-day operational reliability.",
+    ],
+    benefits: [
+      { title: "Proactive Monitoring", description: "24/7 system health checks που detect και resolve issues πριν impact users." },
+      { title: "Predictable Costs", description: "Fixed monthly pricing που simplifies budgeting vs reactive break-fix models." },
+      { title: "Security Maintenance", description: "Regular patching, antivirus updates και vulnerability remediation on schedule." },
+      { title: "Dedicated Support", description: "Responsive help desk με defined SLAs για incident response και resolution." },
+    ],
+    process: makeProcess("Managed IT Services"),
+  },
+  "technical-support": {
+    title: "Τεχνική Υποστήριξη",
+    tagline: "Responsive help desk και technical assistance when your team needs it most.",
+    description: [
+      "Technology issues disrupt productivity και frustrate users. Η Teraplus Solutions provides structured technical support με defined response times, escalation paths και knowledge base development.",
+      "Support team handles incident triage, troubleshooting, remote assistance και vendor coordination across organization.",
+      "Complement internal IT teams ή fully outsourced support function, scaling coverage to match operating hours.",
+    ],
+    benefits: [
+      { title: "Defined SLAs", description: "Guaranteed response και resolution times based on issue severity και business impact." },
+      { title: "Multi-Channel Support", description: "Assistance via email, phone, chat και ticketing systems." },
+      { title: "Knowledge Base", description: "Documented solutions και self-service articles που reduce repeat incidents." },
+      { title: "Escalation Management", description: "Clear paths to senior engineers και vendor coordination για complex problems." },
+    ],
+    process: makeProcess("Τεχνική Υποστήριξη"),
+  },
+  "network-infrastructure": {
+    title: "Δικτυακή Υποδομή",
+    tagline: "Reliable, secure network design για connected modern workplaces.",
+    description: [
+      "Network infrastructure underpins κάθε digital interaction στον οργανισμό σας. Design, implement και maintain wired/wireless networks, VPNs, firewalls και SD-WAN για offices, data centers και remote workforces.",
+      "Site surveys, capacity planning, segmentation design και performance optimization ensure connectivity meets business demands.",
+      "Office relocations έως multi-site expansions — secure, scalable, manageable network infrastructure.",
+    ],
+    benefits: [
+      { title: "Secure Segmentation", description: "Network zones που isolate sensitive systems και limit lateral movement risks." },
+      { title: "High Availability", description: "Redundant links, failover configurations και load balancing για uninterrupted connectivity." },
+      { title: "Remote Access", description: "VPN και zero-trust solutions για secure work from any location." },
+      { title: "Performance Optimization", description: "QoS policies και bandwidth management για voice, video και critical applications." },
+    ],
+    process: makeProcess("Δικτυακή Υποδομή"),
+  },
+  "server-infrastructure": {
+    title: "Server Υποδομή",
+    tagline: "Enterprise-grade server environments built for stability και performance.",
+    description: [
+      "Server infrastructure remains critical για applications, databases, file services και virtualization. Η Teraplus Solutions designs και manages on-premises, hybrid και cloud-based server environments.",
+      "Hardware specification, OS hardening, virtualization platforms, storage configuration και disaster recovery planning.",
+      "Ensure workloads run on reliable, properly sized, well-maintained foundations.",
+    ],
+    benefits: [
+      { title: "Right-Sized Hardware", description: "Capacity planning matching server resources to actual workload requirements." },
+      { title: "Hardened Configurations", description: "Security baselines, patch schedules και access controls για server environments." },
+      { title: "Virtualization Efficiency", description: "VMware, Hyper-V ή Proxmox deployments maximizing hardware utilization." },
+      { title: "Disaster Recovery", description: "Backup, replication και recovery procedures tested on regular schedule." },
+    ],
+    process: makeProcess("Server Υποδομή"),
+  },
+  cybersecurity: {
+    title: "Cybersecurity",
+    tagline: "Comprehensive protection against evolving digital threats.",
+    description: [
+      "Cyber threats grow in sophistication και frequency. Η Teraplus Solutions delivers cybersecurity spanning risk assessment, security architecture, penetration testing και incident response planning.",
+      "Layered defenses: endpoint protection, network security, identity management, email filtering και security awareness training.",
+      "Security approach aligned με NIST και ISO 27001 frameworks για structured improvement paths.",
+    ],
+    benefits: [
+      { title: "Risk Assessment", description: "Identification και prioritization vulnerabilities across technology environment." },
+      { title: "Layered Defense", description: "Multiple security controls protecting endpoints, networks, applications και data." },
+      { title: "Compliance Support", description: "Security controls και documentation aligned με industry regulations." },
+      { title: "Incident Preparedness", description: "Response plans, tabletop exercises και recovery procedures για security events." },
+    ],
+    process: makeProcess("Cybersecurity"),
+  },
+  "system-integration": {
+    title: "System Integration",
+    tagline: "Connect disparate systems into unified, efficient technology ecosystem.",
+    description: [
+      "Organizations accumulate software from multiple vendors, acquisitions και departmental purchases. System integration eliminates data silos connecting applications, databases και services.",
+      "Integration architectures using APIs, message queues, ETL pipelines και middleware platforms synchronize data reliably.",
+      "Projects include data flow mapping, error recovery, transaction health monitoring και dependency documentation.",
+    ],
+    benefits: [
+      { title: "Eliminated Data Silos", description: "Consistent, synchronized data across CRM, ERP, e-commerce και custom applications." },
+      { title: "Automated Workflows", description: "Event-driven integrations triggering actions across systems without manual intervention." },
+      { title: "Reduced Duplication", description: "Single data entry points propagating updates to all connected systems." },
+      { title: "Integration Monitoring", description: "Dashboards και alerts για failed transactions, latency και data quality issues." },
+    ],
+    process: makeProcess("System Integration"),
+  },
+  "maintenance-support": {
+    title: "Συντήρηση & Υποστήριξη",
+    tagline: "Keep software και systems healthy με ongoing care και updates.",
+    description: [
+      "Software και infrastructure require continuous attention after launch. Maintenance και support provide bug fixes, security patches, performance optimization και feature enhancements on schedule.",
+      "Establish SLAs, change management procedures και release calendars balancing stability με ongoing improvement.",
+      "Custom application, website ή integrated platform — ensure technology remains secure, compatible και aligned με user expectations.",
+    ],
+    benefits: [
+      { title: "Scheduled Updates", description: "Regular patch cycles για security, dependencies και platform compatibility." },
+      { title: "Bug Resolution", description: "Prioritized defect fixes με transparent tracking και communication." },
+      { title: "Performance Tuning", description: "Ongoing optimization queries, caching και resource utilization." },
+      { title: "Enhancement Roadmap", description: "Collaborative planning για incremental feature additions και improvements." },
+    ],
+    process: makeProcess("Συντήρηση & Υποστήριξη"),
+  },
+};
